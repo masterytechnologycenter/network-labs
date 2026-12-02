@@ -4,3 +4,5 @@ nav:
   - "PT-TP01 · Le réseau d'un petit bureau… et la passerelle oubliée": PT-TP01-petit-bureau
   - "PT-TP02 · Les deux nouveaux PC de l'accueil n'ont pas de réseau": PT-TP02-relais-dhcp
   - "PT-TP03 · Le stagiaire est branché, mais rien ne marche": PT-TP03-port-desactive
+  - "PT-TP04 · Le site intranet ne s'ouvre pas… mais le ping marche": PT-TP04-dns-intranet
+  - "PT-TP05 · L'imprimante ne marche plus pour personne": PT-TP05-conflit-imprimante
