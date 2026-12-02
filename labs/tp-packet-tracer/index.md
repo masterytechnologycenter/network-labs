@@ -7,3 +7,5 @@ Les TP de la série **TP Packet Tracer** : on construit un petit réseau de zér
 | [PT-TP01](PT-TP01-petit-bureau/README.md) | Le réseau d'un petit bureau… et la passerelle oubliée | 1.3 · 1.6 | Débutant |
 | [PT-TP02](PT-TP02-relais-dhcp/README.md) | Les deux nouveaux PC de l'accueil n'ont pas de réseau | 1.7 | Débutant |
 | [PT-TP03](PT-TP03-port-desactive/README.md) | Le stagiaire est branché, mais rien ne marche | 1.1 | Débutant |
+| [PT-TP04](PT-TP04-dns-intranet/README.md) | Le site intranet ne s'ouvre pas… mais le ping marche | 1.6 · 1.7 | Débutant |
+| [PT-TP05](PT-TP05-conflit-imprimante/README.md) | L'imprimante ne marche plus pour personne | 1.6 | Débutant |

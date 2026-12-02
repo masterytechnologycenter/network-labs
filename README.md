@@ -52,6 +52,8 @@ Les images d'équipements ne sont pas fournies.
 | PT-TP01 | [Le réseau d'un petit bureau… et la passerelle oubliée](labs/tp-packet-tracer/PT-TP01-petit-bureau/README.md) | Débutant | 12/11/2026 | [.pkt](labs/tp-packet-tracer/PT-TP01-petit-bureau/topology/PT-TP01-petit-bureau.pkt) |
 | PT-TP02 | [Les deux nouveaux PC de l'accueil n'ont pas de réseau](labs/tp-packet-tracer/PT-TP02-relais-dhcp/README.md) | Débutant | 20/11/2026 | [.pkt](labs/tp-packet-tracer/PT-TP02-relais-dhcp/topology/PT-TP02-dhcp.pkt) |
 | PT-TP03 | [Le stagiaire est branché, mais rien ne marche](labs/tp-packet-tracer/PT-TP03-port-desactive/README.md) | Débutant | 26/11/2026 | [.pkt](labs/tp-packet-tracer/PT-TP03-port-desactive/topology/PT-TP03-panne.pkt) |
+| PT-TP04 | [Le site intranet ne s'ouvre pas… mais le ping marche](labs/tp-packet-tracer/PT-TP04-dns-intranet/README.md) | Débutant | 02/12/2026 | [.pkt](labs/tp-packet-tracer/PT-TP04-dns-intranet/topology/PT-TP04-panne.pkt) |
+| PT-TP05 | [L'imprimante ne marche plus pour personne](labs/tp-packet-tracer/PT-TP05-conflit-imprimante/README.md) | Débutant | 06/12/2026 | [.pkt](labs/tp-packet-tracer/PT-TP05-conflit-imprimante/topology/PT-TP05-panne.pkt) |
 
 ## Incidents en entreprise
 
