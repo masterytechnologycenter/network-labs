@@ -54,6 +54,7 @@ Les images d'équipements ne sont pas fournies.
 | PT-TP03 | [Le stagiaire est branché, mais rien ne marche](labs/tp-packet-tracer/PT-TP03-port-desactive/README.md) | Débutant | 26/11/2026 | [.pkt](labs/tp-packet-tracer/PT-TP03-port-desactive/topology/PT-TP03-panne.pkt) |
 | PT-TP04 | [Le site intranet ne s'ouvre pas… mais le ping marche](labs/tp-packet-tracer/PT-TP04-dns-intranet/README.md) | Débutant | 02/12/2026 | [.pkt](labs/tp-packet-tracer/PT-TP04-dns-intranet/topology/PT-TP04-panne.pkt) |
 | PT-TP05 | [L'imprimante ne marche plus pour personne](labs/tp-packet-tracer/PT-TP05-conflit-imprimante/README.md) | Débutant | 06/12/2026 | [.pkt](labs/tp-packet-tracer/PT-TP05-conflit-imprimante/topology/PT-TP05-panne.pkt) |
+| PT-TP06 | [Les invités du Wi-Fi voient nos dossiers](labs/tp-packet-tracer/PT-TP06-wifi-invites/README.md) | Débutant | à venir | [.pkt](labs/tp-packet-tracer/PT-TP06-wifi-invites/topology/PT-TP06-panne.pkt) |
 
 ## Incidents en entreprise
 
