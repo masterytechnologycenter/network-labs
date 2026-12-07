@@ -6,3 +6,4 @@ nav:
   - "PT-TP03 · Le stagiaire est branché, mais rien ne marche": PT-TP03-port-desactive
   - "PT-TP04 · Le site intranet ne s'ouvre pas… mais le ping marche": PT-TP04-dns-intranet
   - "PT-TP05 · L'imprimante ne marche plus pour personne": PT-TP05-conflit-imprimante
+  - "PT-TP06 · Les invités du Wi-Fi voient nos dossiers": PT-TP06-wifi-invites

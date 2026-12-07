@@ -9,3 +9,4 @@ Les TP de la série **TP Packet Tracer** : on construit un petit réseau de zér
 | [PT-TP03](PT-TP03-port-desactive/README.md) | Le stagiaire est branché, mais rien ne marche | 1.1 | Débutant |
 | [PT-TP04](PT-TP04-dns-intranet/README.md) | Le site intranet ne s'ouvre pas… mais le ping marche | 1.6 · 1.7 | Débutant |
 | [PT-TP05](PT-TP05-conflit-imprimante/README.md) | L'imprimante ne marche plus pour personne | 1.6 | Débutant |
+| [PT-TP06](PT-TP06-wifi-invites/README.md) | Les invités du Wi-Fi voient nos dossiers | 2.2 | Débutant |
