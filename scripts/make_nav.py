@@ -94,6 +94,26 @@ def main():
             ecrire(lab / ".nav.yml", pages)
         ecrire(dossier / ".nav.yml", menu)
     ecrire(LABS / ".nav.yml", racine)
+    compter_accueil()
+
+
+def compter_accueil():
+    """Recalcule les compteurs des cartes de l'accueil (« 6 TP », « 3 labs ») d'après les dossiers (08/12/2026)."""
+    import re
+    accueil = LABS / "index.md"
+    texte = accueil.read_text(encoding="utf-8")
+    blocs = re.split(r"(?m)^(?=-   :lucide-)", texte)
+    for i, bloc in enumerate(blocs):
+        lien = re.search(r"\]\(([\w-]+)/index\.md\)", bloc)
+        if not lien or 'class="mtc-count"' not in bloc or not (LABS / lien.group(1)).is_dir():
+            continue
+        n = len(labs_du(LABS / lien.group(1)))
+        mot = "TP" if lien.group(1) == "tp-packet-tracer" else ("lab" if n == 1 else "labs")
+        blocs[i] = re.sub(r'<span class="mtc-count">[^<]*</span>', f'<span class="mtc-count">{n} {mot}</span>', bloc, count=1)
+    nouveau = "".join(blocs)
+    if nouveau != texte:
+        accueil.write_bytes(nouveau.encode("utf-8"))
+        print("écrit : labs/index.md (compteurs de l'accueil)")
 
 
 if __name__ == "__main__":
