@@ -14,6 +14,8 @@
     Testé sur EVE-NG Community 5.0.1 et PNETLab. Les images (IOL, vIOS, VPCS, Palo Alto…) ne sont pas fournies : si le nom de ton image diffère, choisis la tienne dans les réglages du nœud.
 <!-- /import-lab -->
 
+**Packet Tracer :** [:material-download: Télécharger DEB-01.pkt](topology/DEB-01.pkt){ .md-button } Ouvre-le dans Packet Tracer : le lab est prêt : routeur configuré, adresses des PC en place.
+
 Le lab de la vidéo DEB-01 : tu construis deux réseaux reliés par un routeur, puis tu **observes** ce que la vidéo montre (table MAC qui se remplit, passerelle, adresses MAC qui changent à chaque saut).
 
 ## Topologie

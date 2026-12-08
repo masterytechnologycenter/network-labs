@@ -14,6 +14,8 @@
     Testé sur EVE-NG Community 5.0.1 et PNETLab. Les images (IOL, vIOS, VPCS, Palo Alto…) ne sont pas fournies : si le nom de ton image diffère, choisis la tienne dans les réglages du nœud.
 <!-- /import-lab -->
 
+**Packet Tracer :** [:material-download: Télécharger INC-05.pkt](topology/INC-05.pkt){ .md-button } Ouvre-le dans Packet Tracer : le lab démarre avec la panne du ticket, à toi de la trouver.
+
 !!! danger "Ticket INC-05 · Priorité P1"
     **Lundi 8 h 05.** Le switch d'accès du 2e étage a été remplacé cette nuit par un prestataire. Ce matin, plus aucun poste de l'étage n'accède au serveur de fichiers. Les deux câbles vers le switch de distribution sont bien branchés.
 

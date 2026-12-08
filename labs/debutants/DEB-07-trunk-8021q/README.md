@@ -13,6 +13,8 @@
     Testé sur EVE-NG Community 5.0.1 et PNETLab. Les images (IOL, vIOS, VPCS, Palo Alto…) ne sont pas fournies : si le nom de ton image diffère, choisis la tienne dans les réglages du nœud.
 <!-- /import-lab -->
 
+**Packet Tracer :** [:material-download: Télécharger DEB-07.pkt](topology/DEB-07.pkt){ .md-button } Ouvre-le dans Packet Tracer : le lab démarre avec la panne du ticket, à toi de la trouver.
+
 ## Ticket
 « COMPTA-1 (étage 1) ne joint pas COMPTA-2 (étage 2). Ils sont pourtant tous les deux dans le VLAN 10. »
 

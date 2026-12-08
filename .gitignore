@@ -23,3 +23,8 @@ site/
 
 # Labs complets en HTML : documents de travail de l'auteur, jamais publiés (on publie le PDF)
 labs/**/docs/*.html
+
+# Scripts PTBuilder qui génèrent les .pkt (privés, jamais en ligne : décision de l'auteur du 17/11/2026)
+*builder*.js
+configs/packet-tracer/
+**/configs/packet-tracer/
