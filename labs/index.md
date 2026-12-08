@@ -36,7 +36,7 @@ Labs réseau et sécurité **gratuits**, construits à partir de vraies pannes d
 
     [:lucide-arrow-right: Ouvrir le parcours](debutants/index.md)
 
--   :lucide-monitor:{ .lg } **TP Packet Tracer** <span class="mtc-count">1 TP</span>
+-   :lucide-monitor:{ .lg } **TP Packet Tracer** <span class="mtc-count">6 TP</span>
 
     ---
 
