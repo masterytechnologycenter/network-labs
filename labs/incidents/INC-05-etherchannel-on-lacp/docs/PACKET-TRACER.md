@@ -136,8 +136,8 @@ write memory
 
 ## 7. Observer comme dans la vidéo
 
-1. Sur DIST-SW : show lacp neighbor : aucun voisin LACP tant qu'ACC-1 est en mode on
-2. Après la correction (ACC-1 en mode active), sur les deux switchs : show etherchannel summary : Po1(SU), Gi0/1(P) et Gi0/2(P)
+1. Avant la correction, show etherchannel summary : colonne Protocol à LACP sur DIST-SW, vide (-) sur ACC-1 ; Po1(SD) et ports (I) sur DIST-SW, Po1(SU) et ports (P) sur ACC-1 (show lacp n'existe pas sur le 2960 de Packet Tracer)
+2. Après la correction (ACC-1 en mode active), sur les deux switchs : show etherchannel summary : Po1(SU), protocole LACP, Gi0/1(P) et Gi0/2(P)
 3. Depuis PC-1 : ping 10.5.10.10 : réussi
 
 ## 8. Enregistrer
