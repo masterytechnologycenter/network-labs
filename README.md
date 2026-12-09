@@ -56,6 +56,12 @@ Les images d'équipements ne sont pas fournies.
 | PT-TP05 | [L'imprimante ne marche plus pour personne](labs/tp-packet-tracer/PT-TP05-conflit-imprimante/README.md) | Débutant | 06/12/2026 | [.pkt](labs/tp-packet-tracer/PT-TP05-conflit-imprimante/topology/PT-TP05-panne.pkt) |
 | PT-TP06 | [Les invités du Wi-Fi voient nos dossiers](labs/tp-packet-tracer/PT-TP06-wifi-invites/README.md) | Débutant | à venir | [.pkt](labs/tp-packet-tracer/PT-TP06-wifi-invites/topology/PT-TP06-panne.pkt) |
 
+## Formation CCNA v2.0
+| ID | Lab | Niveau | Vidéo | Fichier |
+|----|-----|--------|-------|-----|
+| CCNA 1.3 | [Un nouveau poste, aucun ping](labs/ccna-v2/LAB-1.3-masque/README.md) | Débutant | à venir | [.pkt](labs/ccna-v2/LAB-1.3-masque/topology/CCNA-LAB-1.3.pkt) |
+| CCNA B1 | [L'agence n'ouvre plus le site du fournisseur](labs/ccna-v2/LAB-B1-reseau/README.md) | Débutant | à venir | [.pkt](labs/ccna-v2/LAB-B1-reseau/topology/CCNA-LAB-B1.pkt) |
+
 ## Incidents en entreprise
 
 | ID | Lab | Niveau | Vidéo | Zip |

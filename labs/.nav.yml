@@ -3,6 +3,7 @@ nav:
   - "Accueil": index.md
   - "Débutants": debutants
   - "TP Packet Tracer": tp-packet-tracer
+  - "Formation CCNA v2.0": ccna-v2
   - "Incidents en entreprise": incidents
   - "Sécurité réseau": securite
   - "Cas pratiques": cas-pratiques

@@ -20,6 +20,7 @@ LABS = Path(__file__).resolve().parent.parent / "labs"
 PARCOURS = [
     ("debutants", "Débutants"),
     ("tp-packet-tracer", "TP Packet Tracer"),
+    ("ccna-v2", "Formation CCNA v2.0"),
     ("incidents", "Incidents en entreprise"),
     ("securite", "Sécurité réseau"),
     ("cas-pratiques", "Cas pratiques"),
