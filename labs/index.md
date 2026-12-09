@@ -44,6 +44,14 @@ Labs réseau et sécurité **gratuits**, construits à partir de vraies pannes d
 
     [:lucide-arrow-right: Ouvrir le parcours](tp-packet-tracer/index.md)
 
+-   :lucide-book-open:{ .lg } **Formation CCNA v2.0** <span class="mtc-count">2 labs</span>
+
+    ---
+
+    Les labs des leçons de la formation CCNA v2.0, dans l'ordre : un ticket, la panne, le fichier `.pkt`.
+
+    [:lucide-arrow-right: Ouvrir le parcours](ccna-v2/index.md)
+
 -   :lucide-siren:{ .lg } **Incidents en entreprise** <span class="mtc-count">3 labs</span>
 
     ---

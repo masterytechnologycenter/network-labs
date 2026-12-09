@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<lab name="CCNA-LAB-1-3-Masque" id="7465885d-845e-5e61-ad85-3bd42bc75bb1" version="1" scripttimeout="300" lock="0" author="Hilaire TCHOUATEU">
+  <description>CCNA-LAB-1.3 · Un nouveau poste, aucun ping</description>
+  <topology>
+    <nodes>
+      <node id="1" name="R1" type="qemu" template="vios" image="vios-adventerprisek9-m.spa.159-3.m2" uuid="517f0363-ff88-5c82-9688-8ddc53b61550" cpu="1" ram="1024" ethernet="4" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -rtc base=utc" qemu_arch="x86_64" console="telnet" delay="0" icon="Router.png" config="1" left="520" top="264">
+        <interface id="0" name="Gi0/0" type="ethernet" network_id="1"/>
+      </node>
+      <node id="2" name="SW1" type="qemu" template="viosl2" image="viosl2-adventerprisek9-m.ssa.high_iron_20200929" uuid="b814372e-3532-5d53-974d-68955a338b0b" cpu="1" ram="1024" ethernet="8" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -rtc base=utc" qemu_arch="x86_64" console="telnet" delay="0" icon="Switch.png" config="1" left="520" top="454">
+        <interface id="1" name="Gi0/1" type="ethernet" network_id="1"/>
+        <interface id="4" name="Gi1/0" type="ethernet" network_id="2"/>
+        <interface id="5" name="Gi1/1" type="ethernet" network_id="3"/>
+      </node>
+      <node id="3" name="PC1" type="vpcs" template="vpcs" image="" ethernet="1" console="telnet" delay="0" icon="Desktop.png" config="1" left="280" top="644">
+        <interface id="0" name="eth0" type="ethernet" network_id="2"/>
+      </node>
+      <node id="4" name="PC2" type="vpcs" template="vpcs" image="" ethernet="1" console="telnet" delay="0" icon="Desktop.png" config="1" left="760" top="644">
+        <interface id="0" name="eth0" type="ethernet" network_id="3"/>
+      </node>
+    </nodes>
+    <networks>
+      <network id="1" type="bridge" name="Net-R1-SW1" left="520" top="359" visibility="0"/>
+      <network id="2" type="bridge" name="Net-SW1-PC1" left="400" top="549" visibility="0"/>
+      <network id="3" type="bridge" name="Net-SW1-PC2" left="640" top="549" visibility="0"/>
+    </networks>
+  </topology>
+  <objects>
+    <textobjects>
+      <textobject id="1" name="LAN 192.168.10.0/24" type="square">
+        <data>PGRpdiBpZD0iY3VzdG9tU2hhcGUxIiBjbGFzcz0iY3VzdG9tU2hhcGUgY3VzdG9tU2hhcGUxIGNvbnRleHQtbWVudSIgZGF0YS1wYXRoPSIxIiBzdHlsZT0iZGlzcGxheTogaW5saW5lOyBwb3NpdGlvbjogYWJzb2x1dGU7IGxlZnQ6IDE4MHB4OyB0b3A6IDE5NHB4OyBjdXJzb3I6IG1vdmU7IHotaW5kZXg6IDE7Ij48c3ZnIHdpZHRoPSI3MDAiIGhlaWdodD0iNTYwIj48cmVjdCB4PSIxLjUiIHk9IjEuNSIgd2lkdGg9IjY5NyIgaGVpZ2h0PSI1NTciIHJ4PSIxNCIgZmlsbD0iIzBCMzdENCIgZmlsbC1vcGFjaXR5PSIwLjEiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlPSIjMEIzN0Q0IiBzdHJva2UtZGFzaGFycmF5PSIxMCw2Ij48L3JlY3Q+PC9zdmc+PC9kaXY+</data>
+      </textobject>
+      <textobject id="2" name="LAN 192.168.10.0/24 (titre)" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDIiIGNsYXNzPSJjdXN0b21TaGFwZSBjdXN0b21UZXh0IGNvbnRleHQtbWVudSIgZGF0YS1wYXRoPSIyIiBzdHlsZT0icG9zaXRpb246IGFic29sdXRlOyBkaXNwbGF5OiBibG9jazsgdG9wOiAxODJweDsgbGVmdDogMTk0cHg7IGN1cnNvcjogbW92ZTsgei1pbmRleDogMTAwMTsiPjxwIHN0eWxlPSJwYWRkaW5nLXRvcDozcHg7cGFkZGluZy1yaWdodDoxMnB4O3BhZGRpbmctYm90dG9tOjNweDtwYWRkaW5nLWxlZnQ6MTJweDtiYWNrZ3JvdW5kLWNvbG9yOnJnYmEoMTEsIDU1LCAyMTIsIDEpO2JvcmRlci1yYWRpdXM6MTJweDsiIHBvc2l0aW9uYWJsZT0idHJ1ZSI+PHNwYW4gc3R5bGU9ImNvbG9yOnJnYmEoMjU1LCAyNTUsIDI1NSwgMSk7Ij48c3BhbiBzdHlsZT0iZm9udC1zaXplOjE0cHg7Ij5MQU4gMTkyLjE2OC4xMC4wLzI0PC9zcGFuPjwvc3Bhbj48L3A+PC9kaXY+</data>
+      </textobject>
+      <textobject id="3" name="Images vIOS (routeur), vIOS" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDMiIGNsYXNzPSJjdXN0b21TaGFwZSBjdXN0b21UZXh0IGNvbnRleHQtbWVudSIgZGF0YS1wYXRoPSIzIiBzdHlsZT0icG9zaXRpb246IGFic29sdXRlOyBkaXNwbGF5OiBibG9jazsgdG9wOiA4MDRweDsgbGVmdDogMTgwcHg7IGN1cnNvcjogbW92ZTsgei1pbmRleDogMTAwMjsiPjxwIHN0eWxlPSIiIHBvc2l0aW9uYWJsZT0idHJ1ZSI+PHNwYW4gc3R5bGU9ImNvbG9yOnJnYmEoNzQsIDg1LCAxMDIsIDEpOyI+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5OkFyaWFsLCBzYW5zLXNlcmlmOyI+PHNwYW4gc3R5bGU9ImZvbnQtc2l6ZToxMnB4OyI+SW1hZ2VzIDogdklPUyAocm91dGV1ciksIHZJT1MgTDIgKHN3aXRjaCksIFZQQ1MgKFBDKSAmIzE4MzsgbGFicy5tYXN0ZXJ5dGVjaGNlbnRlci5jb208L3NwYW4+PC9zcGFuPjwvc3Bhbj48L3A+PC9kaXY+</data>
+      </textobject>
+      <textobject id="4" name="Bandeau" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDQiIGNsYXNzPSJjdXN0b21TaGFwZSBjdXN0b21UZXh0IGNvbnRleHQtbWVudSIgZGF0YS1wYXRoPSI0IiBzdHlsZT0icG9zaXRpb246IGFic29sdXRlOyBkaXNwbGF5OiBibG9jazsgdG9wOiA0MHB4OyBsZWZ0OiA0MHB4OyB3aWR0aDogMTIyMHB4OyBoZWlnaHQ6IDEwNHB4OyBjdXJzb3I6IG1vdmU7IHotaW5kZXg6IDEwMDM7Ij48cCBzdHlsZT0icGFkZGluZy10b3A6MTRweDtwYWRkaW5nLXJpZ2h0OjI0cHg7cGFkZGluZy1ib3R0b206MTRweDtwYWRkaW5nLWxlZnQ6MjRweDtiYWNrZ3JvdW5kLWNvbG9yOnJnYmEoNiwgMjAsIDUxLCAxKTtib3JkZXItcmFkaXVzOjE0cHg7IiBwb3NpdGlvbmFibGU9InRydWUiPjxzcGFuIHN0eWxlPSJjb2xvcjpyZ2JhKDI1NSwgMjU1LCAyNTUsIDEpOyI+PHNwYW4gc3R5bGU9ImZvbnQtc2l6ZToxMnB4OyI+TUFTVEVSWTwvc3Bhbj48L3NwYW4+IDxzcGFuIHN0eWxlPSJjb2xvcjpyZ2JhKDc3LCAxMjMsIDI1NSwgMSk7Ij48c3BhbiBzdHlsZT0iZm9udC1zaXplOjEycHg7Ij5URUNIPC9zcGFuPjwvc3Bhbj4gPHNwYW4gc3R5bGU9ImNvbG9yOnJnYmEoMTA4LCAyMDEsIDQ3LCAxKTsiPjxzcGFuIHN0eWxlPSJmb250LXNpemU6MTJweDsiPkNFTlRFUjwvc3Bhbj48L3NwYW4+PHNwYW4gc3R5bGU9ImNvbG9yOnJnYmEoMTc0LCAxODQsIDE5OCwgMSk7Ij48c3BhbiBzdHlsZT0iZm9udC1zaXplOjEycHg7Ij4gJiMxODM7IENDTkEgdjI8L3NwYW4+PC9zcGFuPjxicj48c3BhbiBzdHlsZT0iY29sb3I6cmdiYSgyNTUsIDI1NSwgMjU1LCAxKTsiPjxzcGFuIHN0eWxlPSJmb250LXNpemU6MjRweDsiPkxBQiAxLjMgJiMxODM7IFVuIG5vdXZlYXUgcG9zdGUsIGF1Y3VuIHBpbmc8L3NwYW4+PC9zcGFuPjxicj48c3BhbiBzdHlsZT0iYmFja2dyb3VuZC1jb2xvcjpyZ2JhKDgzLCAxNzIsIDMzLCAxKTsiPjxzcGFuIHN0eWxlPSJjb2xvcjpyZ2JhKDI1NSwgMjU1LCAyNTUsIDEpOyI+PHNwYW4gc3R5bGU9ImZvbnQtc2l6ZToxMnB4OyI+Jm5ic3A7T2JqZWN0aWYgMS4zJm5ic3A7PC9zcGFuPjwvc3Bhbj48L3NwYW4+PC9wPjwvZGl2Pg==</data>
+      </textobject>
+      <textobject id="5" name="Ticket" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDUiIGNsYXNzPSJjdXN0b21TaGFwZSBjdXN0b21UZXh0IGNvbnRleHQtbWVudSIgZGF0YS1wYXRoPSI1IiBzdHlsZT0icG9zaXRpb246IGFic29sdXRlOyBkaXNwbGF5OiBibG9jazsgdG9wOiAxODRweDsgbGVmdDogOTIwcHg7IHdpZHRoOiAzNDBweDsgY3Vyc29yOiBtb3ZlOyB6LWluZGV4OiAxMDAzOyI+PHAgc3R5bGU9InBhZGRpbmctdG9wOjEycHg7cGFkZGluZy1yaWdodDoxNnB4O3BhZGRpbmctYm90dG9tOjEycHg7cGFkZGluZy1sZWZ0OjE2cHg7Ym9yZGVyLWxlZnQtc3R5bGU6c29saWQ7Ym9yZGVyLWNvbG9yOnJnYmEoMjE3LCA1OCwgNjEsIDEpO2JhY2tncm91bmQtY29sb3I6cmdiYSgyNTUsIDI1NSwgMjU1LCAxKTtib3JkZXItcmFkaXVzOjEwcHg7IiBwb3NpdGlvbmFibGU9InRydWUiPjxzcGFuIHN0eWxlPSJjb2xvcjpyZ2JhKDIxNywgNTgsIDYxLCAxKTsiPjxzcGFuIHN0eWxlPSJmb250LXNpemU6MTNweDsiPlRJQ0tFVDwvc3Bhbj48L3NwYW4+PGJyPjxzcGFuIHN0eWxlPSJjb2xvcjpyZ2JhKDI3LCAzNiwgNTEsIDEpOyI+PHNwYW4gc3R5bGU9ImZvbnQtc2l6ZToxNHB4OyI+UEMyIHZpZW50IGQmIzgyMTc7JiMyMzQ7dHJlIGluc3RhbGwmIzIzMzsgOiBpbCBuZSBqb2ludCBuaTwvc3Bhbj48L3NwYW4+PGJyPjxzcGFuIHN0eWxlPSJjb2xvcjpyZ2JhKDI3LCAzNiwgNTEsIDEpOyI+PHNwYW4gc3R5bGU9ImZvbnQtc2l6ZToxNHB4OyI+UEMxLCBuaSBsYSBwYXNzZXJlbGxlLiBQQzEsIGx1aSw8L3NwYW4+PC9zcGFuPjxicj48c3BhbiBzdHlsZT0iY29sb3I6cmdiYSgyNywgMzYsIDUxLCAxKTsiPjxzcGFuIHN0eWxlPSJmb250LXNpemU6MTRweDsiPmZvbmN0aW9ubmUuIExlIGMmIzIyNjtibGUgYSAmIzIzMzt0JiMyMzM7IHRlc3QmIzIzMzsuPC9zcGFuPjwvc3Bhbj48L3A+PC9kaXY+</data>
+      </textobject>
+    </textobjects>
+    <configs>
+      <config id="1">ISBDQ05BLUxBQi0xLjMgwrcgUjEgwrcgY29uZmlndXJhdGlvbiBkZSBkw6lwYXJ0IChjb250aWVudCBsYSBwYW5uZSkNCmhvc3RuYW1lIFIxDQpubyBpcCBkb21haW4tbG9va3VwDQppbnRlcmZhY2UgR2lnYWJpdEV0aGVybmV0MC8wDQogZGVzY3JpcHRpb24gTEFOIDE5Mi4xNjguMTAuMC8yNA0KIGlwIGFkZHJlc3MgMTkyLjE2OC4xMC4xIDI1NS4yNTUuMjU1LjANCiBubyBzaHV0ZG93bg0KZW5kDQo=</config>
+      <config id="2">ISBDQ05BLUxBQi0xLjMgwrcgU1cxIMK3IGNvbmZpZ3VyYXRpb24gZGUgZMOpcGFydCAoY29udGllbnQgbGEgcGFubmUpDQpob3N0bmFtZSBTVzENCm5vIGlwIGRvbWFpbi1sb29rdXANCmludGVyZmFjZSBHaWdhYml0RXRoZXJuZXQwLzENCiBkZXNjcmlwdGlvbiBWZXJzIFIxDQppbnRlcmZhY2UgR2lnYWJpdEV0aGVybmV0MS8wDQogZGVzY3JpcHRpb24gUEMxDQppbnRlcmZhY2UgR2lnYWJpdEV0aGVybmV0MS8xDQogZGVzY3JpcHRpb24gUEMyIC0gbm91dmVhdSBwb3N0ZQ0KZW5kDQo=</config>
+      <config id="3">c2V0IHBjbmFtZSBQQzENCmlwIDE5Mi4xNjguMTAuMTAvMjQgMTkyLjE2OC4xMC4xDQpzYXZlDQo=</config>
+      <config id="4">c2V0IHBjbmFtZSBQQzINCmlwIDE5Mi4xNjguMTAuMTMwLzI1IDE5Mi4xNjguMTAuMTI5DQpzYXZlDQo=</config>
+    </configs>
+  </objects>
+</lab>

@@ -1,0 +1,8 @@
+! CCNA-LAB-1.3 · R1 · configuration de départ (contient la panne)
+hostname R1
+no ip domain-lookup
+interface GigabitEthernet0/0
+ description LAN 192.168.10.0/24
+ ip address 192.168.10.1 255.255.255.0
+ no shutdown
+end

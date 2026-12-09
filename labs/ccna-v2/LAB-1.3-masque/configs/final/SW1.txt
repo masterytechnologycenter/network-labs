@@ -1,0 +1,10 @@
+! CCNA-LAB-1.3 · SW1 · configuration corrigée
+hostname SW1
+no ip domain-lookup
+interface GigabitEthernet0/1
+ description Vers R1
+interface GigabitEthernet1/0
+ description PC1
+interface GigabitEthernet1/1
+ description PC2
+end
