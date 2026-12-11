@@ -4,5 +4,6 @@ Les labs de la **formation CCNA v2.0** de Mastery Tech Center, dans l'ordre des 
 
 | Lab | Ticket | Leçon | Niveau |
 |---|---|---|---|
-| [CCNA 1.3](LAB-1.3-masque/README.md) | Un nouveau poste, aucun ping | A1 et A2 · Préparer son labo | Débutant |
-| [CCNA B1](LAB-B1-reseau/README.md) | L'agence n'ouvre plus le site du fournisseur | B1 · Qu'est-ce qu'un réseau ? | Débutant |
+| [LAB A1-A2](LAB-1.3-masque/README.md) | Un nouveau poste, aucun ping | A1 et A2 · Préparer son labo | Débutant |
+| [LAB B1](LAB-B1-reseau/README.md) | L'agence n'ouvre plus le site du fournisseur | B1 · Qu'est-ce qu'un réseau ? | Débutant |
+| [LAB B2](LAB-B2-couches/README.md) | Le serveur répond au ping, mais l'intranet ne s'ouvre pas | B2 · Les modèles OSI et TCP/IP | Débutant |
