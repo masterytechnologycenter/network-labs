@@ -1,5 +1,6 @@
 # Généré par scripts/make_nav.py : ne pas modifier à la main.
 nav:
   - index.md
-  - "CCNA 1.3 · Un nouveau poste, aucun ping": LAB-1.3-masque
-  - "CCNA B1 · L'agence n'ouvre plus le site du fournisseur": LAB-B1-reseau
+  - "LAB A1-A2 · Un nouveau poste, aucun ping": LAB-1.3-masque
+  - "LAB B1 · L'agence n'ouvre plus le site du fournisseur": LAB-B1-reseau
+  - "LAB B2 · Le serveur répond au ping": LAB-B2-couches

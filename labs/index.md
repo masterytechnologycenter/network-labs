@@ -44,7 +44,7 @@ Labs réseau et sécurité **gratuits**, construits à partir de vraies pannes d
 
     [:lucide-arrow-right: Ouvrir le parcours](tp-packet-tracer/index.md)
 
--   :lucide-book-open:{ .lg } **Formation CCNA v2.0** <span class="mtc-count">2 labs</span>
+-   :lucide-book-open:{ .lg } **Formation CCNA v2.0** <span class="mtc-count">3 labs</span>
 
     ---
 

@@ -1,4 +1,4 @@
-# CCNA B1 · L'agence n'ouvre plus le site du fournisseur
+# LAB B1 · L'agence n'ouvre plus le site du fournisseur
 
 | Formation | Bloc | Plateforme | Durée |
 |---|---|---|---|
