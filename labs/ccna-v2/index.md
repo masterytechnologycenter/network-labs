@@ -7,3 +7,7 @@ Les labs de la **formation CCNA v2.0** de Mastery Tech Center, dans l'ordre des 
 | [LAB A1-A2](LAB-1.3-masque/README.md) | Un nouveau poste, aucun ping | A1 et A2 · Préparer son labo | Débutant |
 | [LAB B1](LAB-B1-reseau/README.md) | L'agence n'ouvre plus le site du fournisseur | B1 · Qu'est-ce qu'un réseau ? | Débutant |
 | [LAB B2](LAB-B2-couches/README.md) | Le serveur répond au ping, mais l'intranet ne s'ouvre pas | B2 · Les modèles OSI et TCP/IP | Débutant |
+| [LAB B3](LAB-B3-switch/README.md) | Une adresse MAC inconnue sur le réseau de l'agence | B3 · Ethernet et le switch | Débutant |
+| [LAB B4](LAB-B4-arp/README.md) | Le PC de l'accueil n'atteint pas Internet | B4 · IP, passerelle et ARP | Débutant |
+| [LAB B5](LAB-B5-ports/README.md) | L'audit signale le port 23 de R1 | B5 · TCP, UDP et les ports | Débutant |
+| [LAB B6](LAB-B6-vlan/README.md) | Le nouveau poste de la compta ne joint personne | B6 · Le VLAN depuis zéro | Débutant |

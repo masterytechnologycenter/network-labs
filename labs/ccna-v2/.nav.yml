@@ -4,3 +4,7 @@ nav:
   - "LAB A1-A2 · Un nouveau poste, aucun ping": LAB-1.3-masque
   - "LAB B1 · L'agence n'ouvre plus le site du fournisseur": LAB-B1-reseau
   - "LAB B2 · Le serveur répond au ping": LAB-B2-couches
+  - "LAB B3 · Une adresse MAC inconnue sur le réseau de l'agence": LAB-B3-switch
+  - "LAB B4 · Le PC de l'accueil n'atteint pas Internet": LAB-B4-arp
+  - "LAB B5 · L'audit signale le port 23 de R1": LAB-B5-ports
+  - "LAB B6 · Le nouveau poste de la compta ne joint personne": LAB-B6-vlan
