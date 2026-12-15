@@ -1,0 +1,12 @@
+! CCNA-LAB-1.1 · SW2 · configuration corrigée
+hostname SW2
+no ip domain-lookup
+interface GigabitEthernet0/1
+ description Vers SW1
+ no negotiation auto
+ no speed
+ no duplex
+ negotiation auto
+interface GigabitEthernet1/1
+ description SRV
+end
