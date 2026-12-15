@@ -1,0 +1,8 @@
+! CCNA-LAB-1.1 · SW1 · configuration de départ (contient la panne)
+hostname SW1
+no ip domain-lookup
+interface GigabitEthernet0/1
+ description Vers SW2
+interface GigabitEthernet1/0
+ description PC1
+end

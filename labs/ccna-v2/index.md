@@ -11,3 +11,4 @@ Les labs de la **formation CCNA v2.0** de Mastery Tech Center, dans l'ordre des 
 | [LAB B4](LAB-B4-arp/README.md) | Le PC de l'accueil n'atteint pas Internet | B4 · IP, passerelle et ARP | Débutant |
 | [LAB B5](LAB-B5-ports/README.md) | L'audit signale le port 23 de R1 | B5 · TCP, UDP et les ports | Débutant |
 | [LAB B6](LAB-B6-vlan/README.md) | Le nouveau poste de la compta ne joint personne | B6 · Le VLAN depuis zéro | Débutant |
+| [LAB 1.1](LAB-1.1-duplex/README.md) | Le poste du 2e étage rame, puis plus rien | 1.1 · Interfaces et câbles | Débutant |
