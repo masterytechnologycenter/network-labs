@@ -4,7 +4,7 @@ Les labs de la **formation CCNA v2.0** de Mastery Tech Center, dans l'ordre des 
 
 | Lab | Ticket | Leçon | Niveau |
 |---|---|---|---|
-| [LAB A1-A2](LAB-1.3-masque/README.md) | Un nouveau poste, aucun ping | A1 et A2 · Préparer son labo | Débutant |
+| [LAB A1-A2](LAB-1.3-masque/README.md) | Un nouveau poste, aucun ping | A1, A2 et 1.3 · Adressage IPv4 | Débutant |
 | [LAB B1](LAB-B1-reseau/README.md) | L'agence n'ouvre plus le site du fournisseur | B1 · Qu'est-ce qu'un réseau ? | Débutant |
 | [LAB B2](LAB-B2-couches/README.md) | Le serveur répond au ping, mais l'intranet ne s'ouvre pas | B2 · Les modèles OSI et TCP/IP | Débutant |
 | [LAB B3](LAB-B3-switch/README.md) | Une adresse MAC inconnue sur le réseau de l'agence | B3 · Ethernet et le switch | Débutant |
@@ -12,3 +12,5 @@ Les labs de la **formation CCNA v2.0** de Mastery Tech Center, dans l'ordre des 
 | [LAB B5](LAB-B5-ports/README.md) | L'audit signale le port 23 de R1 | B5 · TCP, UDP et les ports | Débutant |
 | [LAB B6](LAB-B6-vlan/README.md) | Le nouveau poste de la compta ne joint personne | B6 · Le VLAN depuis zéro | Débutant |
 | [LAB 1.1](LAB-1.1-duplex/README.md) | Le poste du 2e étage rame, puis plus rien | 1.1 · Interfaces et câbles | Débutant |
+| [LAB 1.4](LAB-1.4-ipv6/README.md) | Les postes IPv6 restent en link-local | 1.4 · Adressage IPv6 | Débutant |
+| [LAB 1.5](LAB-1.5-wifi/README.md) | Le portable voit le SSID mais ne se connecte pas | 1.5 · Principes du Wi-Fi | Débutant |

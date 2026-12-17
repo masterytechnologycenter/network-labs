@@ -1,0 +1,17 @@
+! CCNA-LAB-1.4 · R2 · configuration de départ (contient la panne)
+! EVE-NG : adresse 192.0.2.x ajoutée pour garder le port allumé (vIOS éteint au démarrage un port sans IPv4) ; ce n'est pas la panne
+hostname R2
+no ip domain-lookup
+ipv6 unicast-routing
+interface GigabitEthernet0/0
+ description LAN serveurs 2001:DB8:20::/64
+ ip address 192.0.2.9 255.255.255.252
+ ipv6 address 2001:DB8:20::1/64
+ no shutdown
+interface GigabitEthernet0/1
+ description Vers R1
+ ip address 192.0.2.6 255.255.255.252
+ ipv6 address 2001:DB8:12::2/64
+ no shutdown
+ipv6 route 2001:DB8:10::/64 2001:DB8:12::1
+end

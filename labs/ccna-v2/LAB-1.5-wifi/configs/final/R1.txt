@@ -1,0 +1,12 @@
+! CCNA-LAB-1.5 · R1 · configuration corrigée
+hostname R1
+no ip domain-lookup
+ip dhcp excluded-address 192.168.30.1 192.168.30.10
+ip dhcp pool WIFI
+ network 192.168.30.0 255.255.255.0
+ default-router 192.168.30.1
+interface GigabitEthernet0/0
+ description LAN Wi-Fi 192.168.30.0/24
+ ip address 192.168.30.1 255.255.255.0
+ no shutdown
+end
