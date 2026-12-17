@@ -2,7 +2,7 @@
 nav:
   - index.md
   - "LAB 1.1 · Le poste du 2e étage rame, puis plus rien": LAB-1.1-duplex
-  - "LAB A1-A2 · Un nouveau poste, aucun ping": LAB-1.3-masque
+  - "LAB 1.3 · Un nouveau poste, aucun ping": LAB-1.3-masque
   - "LAB 1.4 · Les postes IPv6 restent en link-local": LAB-1.4-ipv6
   - "LAB 1.5 · Le portable voit le SSID mais ne se connecte pas": LAB-1.5-wifi
   - "LAB B1 · L'agence n'ouvre plus le site du fournisseur": LAB-B1-reseau

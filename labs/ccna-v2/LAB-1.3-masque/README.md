@@ -1,4 +1,4 @@
-# LAB A1-A2 · Un nouveau poste, aucun ping
+# LAB 1.3 · Un nouveau poste, aucun ping
 
 | Formation | Objectif CCNA v2.0 | Plateforme | Durée |
 |---|---|---|---|
