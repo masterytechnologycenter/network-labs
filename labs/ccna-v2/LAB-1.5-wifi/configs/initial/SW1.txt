@@ -1,0 +1,12 @@
+! CCNA-LAB-1.5 · SW1 · configuration de départ (contient la panne)
+hostname SW1
+no ip domain-lookup
+interface FastEthernet0/2
+ description AP 3702i (PoE)
+interface FastEthernet0/3
+ description PC-ADMIN
+interface GigabitEthernet0/1
+ description R1
+interface GigabitEthernet0/2
+ description WLC-2504
+end
