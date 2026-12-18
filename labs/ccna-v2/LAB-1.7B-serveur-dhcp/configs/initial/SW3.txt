@@ -1,0 +1,10 @@
+! CCNA-LAB-1.7B · SW3 · configuration de départ (contient la panne)
+hostname SW3
+no ip domain-lookup
+interface GigabitEthernet1/0
+ description PC31
+ spanning-tree portfast
+interface GigabitEthernet1/1
+ description Imprimante IMP3
+ spanning-tree portfast
+end

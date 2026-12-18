@@ -1,0 +1,21 @@
+! CCNA-LAB-1.6 · R1 · configuration corrigée
+hostname R1
+no ip domain-lookup
+ip dhcp excluded-address 192.168.10.1 192.168.10.99
+ip dhcp pool COMPTA
+ network 192.168.10.0 255.255.255.0
+ default-router 192.168.10.1
+ dns-server 192.168.10.1
+ip dns server
+ip host intranet.mastery.lab 10.20.0.10
+interface GigabitEthernet0/0
+ description LAN compta 192.168.10.0/24
+ ip address 192.168.10.1 255.255.255.0
+ no shutdown
+interface Loopback0
+ description Internet (simule)
+ ip address 203.0.113.1 255.255.255.255
+interface Loopback1
+ description Serveur intranet (simule)
+ ip address 10.20.0.10 255.255.255.255
+end

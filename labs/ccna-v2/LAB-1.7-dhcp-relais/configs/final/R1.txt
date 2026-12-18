@@ -1,0 +1,20 @@
+! CCNA-LAB-1.7 · R1 · configuration corrigée
+! EVE-NG : adresse 192.0.2.x ajoutée pour garder le port allumé (vIOS éteint au démarrage un port sans IPv4) ; ce n'est pas la panne
+hostname R1
+no ip domain-lookup
+interface GigabitEthernet0/0
+ ip address 192.0.2.1 255.255.255.252
+ no shutdown
+interface GigabitEthernet0/0.10
+ encapsulation dot1Q 10
+ ip address 192.168.10.1 255.255.255.0
+ ip helper-address 10.0.0.10
+interface GigabitEthernet0/0.20
+ encapsulation dot1Q 20
+ ip address 192.168.20.1 255.255.255.0
+ ip helper-address 10.0.0.10
+interface GigabitEthernet0/1
+ description Vers SRV-DHCP
+ ip address 10.0.0.1 255.255.255.0
+ no shutdown
+end

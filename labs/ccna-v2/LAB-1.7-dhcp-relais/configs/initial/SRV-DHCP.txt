@@ -1,0 +1,16 @@
+! CCNA-LAB-1.7 · SRV-DHCP · configuration de départ (contient la panne)
+hostname SRV-DHCP
+no ip domain-lookup
+ip dhcp excluded-address 192.168.10.1 192.168.10.9
+ip dhcp excluded-address 192.168.20.1 192.168.20.9
+ip dhcp pool VLAN10
+ network 192.168.10.0 255.255.255.0
+ default-router 192.168.10.1
+ip dhcp pool VLAN20
+ network 192.168.20.0 255.255.255.0
+ default-router 192.168.20.1
+interface GigabitEthernet0/0
+ ip address 10.0.0.10 255.255.255.0
+ no shutdown
+ip route 192.168.10.0 255.255.255.0 10.0.0.1
+end

@@ -1,0 +1,20 @@
+! CCNA-LAB-1.7B · R1 · configuration de départ (contient la panne)
+hostname R1
+no ip domain-lookup
+ip dhcp excluded-address 192.168.20.1 192.168.20.20
+ip dhcp pool ETAGE2
+ network 192.168.20.0 255.255.255.0
+ dns-server 10.1.50.53
+ip dhcp pool ETAGE3
+ network 192.168.30.0 255.255.255.0
+ default-router 192.168.30.1
+ dns-server 10.1.50.53
+interface GigabitEthernet0/0
+ description 2e etage
+ ip address 192.168.20.1 255.255.255.0
+ no shutdown
+interface GigabitEthernet0/1
+ description 3e etage
+ ip address 192.168.30.1 255.255.255.0
+ no shutdown
+end
