@@ -5,6 +5,9 @@ nav:
   - "LAB 1.3 · Un nouveau poste, aucun ping": LAB-1.3-masque
   - "LAB 1.4 · Les postes IPv6 restent en link-local": LAB-1.4-ipv6
   - "LAB 1.5 · Le portable voit le SSID mais ne se connecte pas": LAB-1.5-wifi
+  - "LAB 1.6 · Trois postes, trois plaintes": LAB-1.6-client
+  - "LAB 1.7 · Le VLAN 20 n’obtient pas d’adresse": LAB-1.7-dhcp-relais
+  - "LAB 1.7 B · Le nouveau poste se dispute l'adresse de…": LAB-1.7B-serveur-dhcp
   - "LAB B1 · L'agence n'ouvre plus le site du fournisseur": LAB-B1-reseau
   - "LAB B2 · Le serveur répond au ping": LAB-B2-couches
   - "LAB B3 · Une adresse MAC inconnue sur le réseau de l'agence": LAB-B3-switch

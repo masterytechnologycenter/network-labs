@@ -1,0 +1,10 @@
+! CCNA-LAB-1.7B · SW2 · configuration de départ (contient la panne)
+hostname SW2
+no ip domain-lookup
+interface GigabitEthernet1/0
+ description PC21
+ spanning-tree portfast
+interface GigabitEthernet1/1
+ description PC22
+ spanning-tree portfast
+end

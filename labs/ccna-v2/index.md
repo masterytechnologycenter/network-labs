@@ -14,3 +14,6 @@ Les labs de la **formation CCNA v2.0** de Mastery Tech Center, dans l'ordre des 
 | [LAB 1.3](LAB-1.3-masque/README.md) | Un nouveau poste, aucun ping | 1.3 · Adressage IPv4 (et A1, A2 · Préparer son labo) | Débutant |
 | [LAB 1.4](LAB-1.4-ipv6/README.md) | Les postes IPv6 restent en link-local | 1.4 · Adressage IPv6 | Débutant |
 | [LAB 1.5](LAB-1.5-wifi/README.md) | Le portable voit le SSID mais ne se connecte pas | 1.5 · Principes du Wi-Fi | Débutant |
+| [LAB 1.6](LAB-1.6-client/README.md) | Trois postes, trois plaintes | 1.6 · Dépanner un poste client | Débutant |
+| [LAB 1.7](LAB-1.7-dhcp-relais/README.md) | Le VLAN 20 n’obtient pas d’adresse | 1.7 · DHCPv4 : client, serveur, relais | Débutant |
+| [LAB 1.7 B](LAB-1.7B-serveur-dhcp/README.md) | Le nouveau poste se dispute l'adresse de l'imprimante | 1.7 · DHCPv4 : le serveur sur IOS | Débutant |

@@ -1,0 +1,22 @@
+! CCNA-LAB-1.7 · SW1 · configuration corrigée
+! EVE-NG : vtp mode transparent ajouté pour que le switch vIOS L2 crée les VLAN de cette configuration au démarrage
+hostname SW1
+no ip domain-lookup
+vtp mode transparent
+vlan 10
+ name DONNEES
+vlan 20
+ name COMPTA
+interface GigabitEthernet0/1
+ description Trunk vers R1
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+interface GigabitEthernet1/0
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast
+interface GigabitEthernet1/1
+ switchport mode access
+ switchport access vlan 20
+ spanning-tree portfast
+end

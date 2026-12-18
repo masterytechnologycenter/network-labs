@@ -1,0 +1,4 @@
+# Généré par scripts/make_nav.py : ne pas modifier à la main.
+nav:
+  - README.md
+  - "CCNA-LAB-1.6 · Régler PC2 (Ubuntu 22.04) sous EVE-NG / PnetLab": docs/PC2-LINUX.md
