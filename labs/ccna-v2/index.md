@@ -17,3 +17,5 @@ Les labs de la **formation CCNA v2.0** de Mastery Tech Center, dans l'ordre des 
 | [LAB 1.6](LAB-1.6-client/README.md) | Trois postes, trois plaintes | 1.6 · Dépanner un poste client | Débutant |
 | [LAB 1.7](LAB-1.7-dhcp-relais/README.md) | Le VLAN 20 n’obtient pas d’adresse | 1.7 · DHCPv4 : client, serveur, relais | Débutant |
 | [LAB 1.7 B](LAB-1.7B-serveur-dhcp/README.md) | Le nouveau poste se dispute l'adresse de l'imprimante | 1.7 · DHCPv4 : le serveur sur IOS | Débutant |
+| [LAB 2.1](LAB-2.1-etherchannel/README.md) | L’EtherChannel ne monte pas, le VLAN 20 est coupé | 2.1 · Relier switchs et routeurs | Débutant |
+| [LAB 2.2](LAB-2.2-voix/README.md) | Le téléphone s’allume mais reste sans tonalité | 2.2 · Les ports d’accès | Débutant |

@@ -1,0 +1,31 @@
+! CCNA-LAB-2.1 · SW2 · configuration de départ (contient la panne)
+! EVE-NG : vtp mode transparent ajouté pour que le switch vIOS L2 crée les VLAN de cette configuration au démarrage
+hostname SW2
+no ip domain-lookup
+vtp mode transparent
+vlan 10
+ name DONNEES
+vlan 20
+ name COMPTA
+interface GigabitEthernet0/1
+ description Po1 vers SW1
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ channel-group 1 mode passive
+interface GigabitEthernet0/2
+ description Po1 vers SW1
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ channel-group 1 mode passive
+interface Port-channel1
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+interface GigabitEthernet1/0
+ description SRV
+ switchport mode access
+ switchport access vlan 20
+interface GigabitEthernet1/1
+ description SRV10
+ switchport mode access
+ switchport access vlan 10
+end

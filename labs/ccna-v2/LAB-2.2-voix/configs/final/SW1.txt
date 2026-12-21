@@ -1,0 +1,18 @@
+! CCNA-LAB-2.2 · SW1 · configuration corrigée
+hostname SW1
+no ip domain-lookup
+vlan 10
+ name DONNEES
+vlan 150
+ name VOIX
+interface GigabitEthernet0/1
+ description Trunk vers R1
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+interface FastEthernet0/5
+ description Bureau 12 - telephone + PC
+ switchport mode access
+ switchport access vlan 10
+ switchport voice vlan 150
+ spanning-tree portfast
+end
