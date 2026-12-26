@@ -1,0 +1,9 @@
+! CCNA-LAB-2.3 · SW2 · configuration corrigée
+hostname SW2
+no ip domain-lookup
+lldp run
+interface GigabitEthernet0/1
+ description Vers R1 G0/1
+interface GigabitEthernet0/2
+ description Vers SW3 G0/1
+end

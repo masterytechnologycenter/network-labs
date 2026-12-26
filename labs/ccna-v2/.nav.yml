@@ -10,6 +10,7 @@ nav:
   - "LAB 1.7 B · Le nouveau poste se dispute l'adresse de…": LAB-1.7B-serveur-dhcp
   - "LAB 2.1 · L’EtherChannel ne monte pas, le VLAN 20 est coupé": LAB-2.1-etherchannel
   - "LAB 2.2 · Le téléphone s’allume mais reste sans tonalité": LAB-2.2-voix
+  - "LAB 2.3 · Le schéma réseau est faux": LAB-2.3-cdp-lldp
   - "LAB B1 · L'agence n'ouvre plus le site du fournisseur": LAB-B1-reseau
   - "LAB B2 · Le serveur répond au ping": LAB-B2-couches
   - "LAB B3 · Une adresse MAC inconnue sur le réseau de l'agence": LAB-B3-switch
