@@ -1,0 +1,7 @@
+! CCNA-LAB-2.3 · FAI · configuration de départ (contient la panne)
+hostname FAI
+no ip domain-lookup
+interface GigabitEthernet0/0
+ ip address 203.0.113.1 255.255.255.252
+ no shutdown
+end

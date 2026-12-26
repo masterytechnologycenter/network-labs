@@ -1,0 +1,8 @@
+! CCNA-LAB-2.3 · SW3 · configuration de départ (contient la panne)
+hostname SW3
+no ip domain-lookup
+interface GigabitEthernet0/1
+ description Vers SW1 G0/2
+interface GigabitEthernet0/2
+ description Vers SW2 G0/2
+end
