@@ -60,11 +60,11 @@ Labs réseau et sécurité **gratuits**, construits à partir de vraies pannes d
 
     [:lucide-arrow-right: Ouvrir le parcours](incidents/index.md)
 
--   :lucide-shield-check:{ .lg } **Sécurité réseau** <span class="mtc-count">2 labs</span>
+-   :lucide-shield-check:{ .lg } **Sécurité réseau** <span class="mtc-count">3 labs</span>
 
     ---
 
-    Palo Alto en DMZ : le NAT, les règles, le retour asymétrique. Ce qui casse vraiment une publication.
+    FortiGate : l'ordre des règles. Palo Alto en DMZ : le NAT, les règles, le retour asymétrique. Ce qui casse vraiment une publication.
 
     [:lucide-arrow-right: Ouvrir le parcours](securite/index.md)
 
