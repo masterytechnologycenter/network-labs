@@ -1,0 +1,2 @@
+set pcname MACHINE-LAIT
+ip 192.168.30.20/24 192.168.30.1

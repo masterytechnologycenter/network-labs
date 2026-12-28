@@ -15,6 +15,7 @@ Les images d'équipements ne sont pas fournies.
 ## Sécurité réseau
 | ID | Lab | Niveau | Vidéo | Zip |
 |----|-----|--------|-------|-----|
+| FGT-1 | [FortiGate : la règle existe, mais elle bloque quand même](labs/securite/FGT-1-laiterie/README.md) | Débutant à intermédiaire | à venir | [Page du lab](https://labs.masterytechcenter.com/securite/FGT-1-laiterie/) |
 | SEC-01 | [Palo Alto : la DMZ injoignable après un NAT](labs/securite/SEC-01-paloalto-nat-dmz/README.md) | Intermédiaire | à venir | à venir |
 | SEC-01 | [DMZ : le site web coupé par une carte de sauvegarde](labs/securite/SEC-01-retour-asymetrique-dmz/README.md) | Intermédiaire | à venir | à venir |
 
