@@ -1,0 +1,9 @@
+! CCNA-LAB-2.4 · SW-A · configuration corrigée
+hostname SW-A
+no ip domain-lookup
+interface GigabitEthernet0/1
+ description Vers R1
+interface GigabitEthernet1/0
+ description SRV
+ spanning-tree portfast
+end
