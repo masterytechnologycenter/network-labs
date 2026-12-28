@@ -20,3 +20,4 @@ Les labs de la **formation CCNA v2.0** de Mastery Tech Center, dans l'ordre des 
 | [LAB 2.1](LAB-2.1-etherchannel/README.md) | L’EtherChannel ne monte pas, le VLAN 20 est coupé | 2.1 · Relier switchs et routeurs | Débutant |
 | [LAB 2.2](LAB-2.2-voix/README.md) | Le téléphone s’allume mais reste sans tonalité | 2.2 · Les ports d’accès | Débutant |
 | [LAB 2.3](LAB-2.3-cdp-lldp/README.md) | Le schéma réseau est faux | 2.3 · CDP et LLDP | Débutant |
+| [LAB 2.4](LAB-2.4-multi-pannes/README.md) | Le site B ne joint plus le serveur du site A | 2.4 · Dépanner les niveaux 2 et 3 | Débutant |

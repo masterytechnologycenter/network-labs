@@ -1,0 +1,17 @@
+! CCNA-LAB-2.4 · SW-B · configuration corrigée
+! PNETLab : vtp mode transparent ajouté pour que le switch vIOS L2 crée les VLAN de cette configuration au démarrage
+hostname SW-B
+no ip domain-lookup
+vtp mode transparent
+vlan 20
+ name SITE-B
+interface GigabitEthernet0/1
+ description Trunk vers R2
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+interface GigabitEthernet1/0
+ description PC-B
+ switchport mode access
+ switchport access vlan 20
+ spanning-tree portfast
+end
