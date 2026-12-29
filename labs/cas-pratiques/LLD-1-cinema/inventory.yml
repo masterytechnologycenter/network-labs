@@ -1,0 +1,35 @@
+# LLD-1 · entrée de scripts/make_unl.py
+lab:
+  id: LLD-1
+  title: "Deux routeurs, et tout s'arrête quand même"
+  author: "Hilaire TCHOUATEU"
+
+eve:
+  habillage: mtc
+  name: LLD-1-Cinema
+  nodes:
+    BANQUE: {template: vios-l3, icon: Router-2D-Gen-Dark-S.svg, position: [600, 120]}
+    R1: {template: vios-l3, icon: Router-2D-Gen-Dark-S.svg, position: [300, 340]}
+    R2: {template: vios-l3, icon: Router-2D-Gen-Dark-S.svg, position: [900, 340]}
+    SW-CINEMA: {template: vios-l2, icon: Switch-2D-L2-Generic-S.svg, position: [600, 560]}
+    SRV-DHCP: {template: vios-l3, icon: Server-2D-Generic-S.svg, position: [980, 560]}
+    CAISSE1: {template: vpcs, icon: PC-2D-Desktop-Generic-S.svg, position: [360, 800]}
+    CAISSE2: {template: vpcs, icon: PC-2D-Desktop-Generic-S.svg, position: [840, 800]}
+  links:
+    - [R1, Gi0/0, BANQUE, Gi0/0]
+    - [R2, Gi0/0, BANQUE, Gi0/1]
+    - [R1, Gi0/1, SW-CINEMA, Gi0/0]
+    - [R2, Gi0/1, SW-CINEMA, Gi0/1]
+    - [SW-CINEMA, Gi1/0, SRV-DHCP, Gi0/0]
+    - [SW-CINEMA, Gi0/2, CAISSE1, eth0]
+    - [SW-CINEMA, Gi0/3, CAISSE2, eth0]
+  zones:
+    - {label: "LES CAISSES · VLAN 10", x: 130, y: 710, w: 910, h: 230, color: "#1F5CF0", title_color: "#1F5CF0"}
+  texts:
+    - {x: 30, y: 420, text: "R1 · Gi0/1 10.20.10.2/24"}
+    - {x: 1010, y: 340, text: "R2 · Gi0/1 10.20.10.3/24"}
+    - {x: 480, y: 350, text: "Adresse partagée\nHSRP · 10.20.10.1"}
+    - {x: 1070, y: 560, text: "SRV-DHCP\nGi0/0 10.20.10.4/24"}
+    - {x: 720, y: 110, text: "BANQUE · serveur de paiement\nLoopback0 192.0.2.10/32"}
+
+nodes: []
