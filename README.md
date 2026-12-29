@@ -40,6 +40,7 @@ Les images d'équipements ne sont pas fournies.
 |----|-----|--------|-------|-----|
 | CAS-01 | [Segmentation sécurisée avec OSPF multi-area et Palo Alto](labs/cas-pratiques/CAS-01-ospf-segmentation-paloalto/README.md) | Avancé | à venir | [PDF](labs/cas-pratiques/CAS-01-ospf-segmentation-paloalto/docs/CAS-01_Lab-complet.pdf) |
 | CAS-02 | [BGP multi-homé sécurisé et VRF-lite avec Palo Alto](labs/cas-pratiques/CAS-02-bgp-edge-security/README.md) | Avancé | à venir | [PDF](labs/cas-pratiques/CAS-02-bgp-edge-security/docs/CAS-02_Lab-complet.pdf) |
+| LLD-1 | [Deux routeurs, et tout s'arrête quand même](labs/cas-pratiques/LLD-1-cinema/README.md) | Débutant à CCNA | à venir | [Page du lab](https://labs.masterytechcenter.com/cas-pratiques/LLD-1-cinema/) |
 
 ## Débutants
 | ID | Lab | Niveau | Vidéo | Zip |

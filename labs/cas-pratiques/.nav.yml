@@ -3,3 +3,4 @@ nav:
   - index.md
   - "CAS-01 · Segmentation sécurisée": CAS-01-ospf-segmentation-paloalto
   - "CAS-02 · BGP multi-homé sécurisé": CAS-02-bgp-edge-security
+  - "LLD-1 · Deux routeurs, et tout s'arrête quand même": LLD-1-cinema

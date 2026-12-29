@@ -68,11 +68,11 @@ Labs réseau et sécurité **gratuits**, construits à partir de vraies pannes d
 
     [:lucide-arrow-right: Ouvrir le parcours](securite/index.md)
 
--   :lucide-layers:{ .lg } **Cas pratiques** <span class="mtc-count">2 labs</span>
+-   :lucide-layers:{ .lg } **Cas pratiques** <span class="mtc-count">3 labs</span>
 
     ---
 
-    Des projets de plusieurs heures qui mêlent routage, sécurité et segmentation, comme en production.
+    Des projets de plusieurs heures qui mêlent routage, sécurité et segmentation, comme en production. Et un lab court où l'erreur est dans le plan.
 
     [:lucide-arrow-right: Ouvrir le parcours](cas-pratiques/index.md)
 

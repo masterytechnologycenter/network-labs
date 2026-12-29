@@ -1,0 +1,19 @@
+hostname SW-CINEMA
+no ip domain lookup
+vtp mode transparent
+vlan 10
+ name CAISSES
+interface range GigabitEthernet0/0 - 3
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast edge
+ no shutdown
+interface GigabitEthernet1/0
+ description Vers SRV-DHCP
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast edge
+ no shutdown
+line con 0
+ logging synchronous
+end
