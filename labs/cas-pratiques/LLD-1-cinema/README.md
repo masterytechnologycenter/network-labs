@@ -53,26 +53,23 @@ show standby brief
 
 Cherche pourquoi les caisses restent bloquées avant de lire la suite. Indice : `show ip` sur une caisse.
 
-<details><summary>Voir la solution</summary>
+??? success "Solution"
+    Les caisses visent `10.20.10.2`, l'adresse de R1, au lieu de `10.20.10.1`, l'adresse partagée. Sur SRV-DHCP :
 
-Les caisses visent `10.20.10.2`, l'adresse de R1, au lieu de `10.20.10.1`, l'adresse partagée. Sur SRV-DHCP :
+    ```text
+    enable
+    configure terminal
+    ip dhcp pool CAISSES
+     default-router 10.20.10.1
+    end
+    write memory
+    ```
 
-```text
-enable
-configure terminal
-ip dhcp pool CAISSES
- default-router 10.20.10.1
-end
-write memory
-```
+    Sur chaque caisse, redemande les réglages, puis teste :
 
-Sur chaque caisse, redemande les réglages, puis teste :
+    ```text
+    ip dhcp
+    ping 192.0.2.10
+    ```
 
-```text
-ip dhcp
-ping 192.0.2.10
-```
-
-Le ping passe alors que R1 est toujours éteint. En entreprise, un poste garde ses anciens réglages jusqu'au renouvellement de son bail : il faut le redémarrer ou renouveler son adresse.
-
-</details>
+    Le ping passe alors que R1 est toujours éteint. En entreprise, un poste garde ses anciens réglages jusqu'au renouvellement de son bail : il faut le redémarrer ou renouveler son adresse.

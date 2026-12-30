@@ -1,0 +1,12 @@
+hostname INTERNET
+no ip domain lookup
+no logging console
+interface GigabitEthernet0/0
+ description vers le bureau
+ ip address 203.0.113.1 255.255.255.252
+ no shutdown
+interface GigabitEthernet0/1
+ description vers l'atelier
+ ip address 198.51.100.1 255.255.255.252
+ no shutdown
+end

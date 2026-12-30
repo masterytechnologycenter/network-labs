@@ -19,7 +19,7 @@ Labs réseau et sécurité **gratuits**, construits à partir de vraies pannes d
   <li>✓ EVE-NG Community 5.0.1</li>
   <li>✓ PNETLab</li>
   <li>✓ Packet Tracer</li>
-  <li>10 labs en ligne</li>
+  <li>42 labs en ligne</li>
 </ul>
 
 </div>
@@ -60,19 +60,19 @@ Labs réseau et sécurité **gratuits**, construits à partir de vraies pannes d
 
     [:lucide-arrow-right: Ouvrir le parcours](incidents/index.md)
 
--   :lucide-shield-check:{ .lg } **Sécurité réseau** <span class="mtc-count">3 labs</span>
+-   :lucide-shield-check:{ .lg } **Sécurité réseau** <span class="mtc-count">8 labs</span>
 
     ---
 
-    FortiGate : l'ordre des règles. Palo Alto en DMZ : le NAT, les règles, le retour asymétrique. Ce qui casse vraiment une publication.
+    FortiGate : l'ordre des règles, publier un site, deux lignes Internet. MikroTik : débit, portes ouvertes, VPN. Palo Alto en DMZ : le NAT, les règles, le retour asymétrique. Ce qui casse vraiment une publication.
 
     [:lucide-arrow-right: Ouvrir le parcours](securite/index.md)
 
--   :lucide-layers:{ .lg } **Cas pratiques** <span class="mtc-count">3 labs</span>
+-   :lucide-layers:{ .lg } **Cas pratiques** <span class="mtc-count">6 labs</span>
 
     ---
 
-    Des projets de plusieurs heures qui mêlent routage, sécurité et segmentation, comme en production. Et un lab court où l'erreur est dans le plan.
+    Des projets de plusieurs heures qui mêlent routage, sécurité et segmentation, comme en production. Et des labs courts où l'erreur est dans le plan.
 
     [:lucide-arrow-right: Ouvrir le parcours](cas-pratiques/index.md)
 

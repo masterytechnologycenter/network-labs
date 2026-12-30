@@ -1,0 +1,14 @@
+hostname PC-BOUT
+no ip domain lookup
+no ip routing
+ip default-gateway 10.20.10.1
+ip tcp mss 1460
+ip http client username photo
+ip http client password 0 Photo123
+interface GigabitEthernet0/0
+ description Vers RTR-BOUT
+ ip address 10.20.10.11 255.255.255.0
+ no shutdown
+line con 0
+ logging synchronous
+end

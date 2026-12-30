@@ -1,0 +1,2 @@
+set pcname SRV-FICHIERS
+ip 10.10.10.10/24

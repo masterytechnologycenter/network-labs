@@ -1,0 +1,43 @@
+hostname RTR-SIEGE
+no ip domain lookup
+crypto ikev2 proposal PROP
+ encryption aes-cbc-256
+ integrity sha256
+ group 19
+crypto ikev2 policy POL
+ proposal PROP
+crypto ikev2 keyring CLES
+ peer RTR-BOUT
+  address 198.51.100.2
+  pre-shared-key MasteryLab123
+crypto ikev2 profile PROFIL
+ match identity remote address 198.51.100.2 255.255.255.255
+ authentication remote pre-share
+ authentication local pre-share
+ keyring local CLES
+crypto ipsec transform-set TS esp-aes 256 esp-sha256-hmac
+ mode transport
+crypto ipsec profile TUNNEL
+ set transform-set TS
+ set ikev2-profile PROFIL
+interface GigabitEthernet0/0
+ description Vers Internet
+ ip address 203.0.113.2 255.255.255.252
+ no shutdown
+interface GigabitEthernet0/1
+ description Vers FW-PARFUM
+ ip address 10.10.90.1 255.255.255.248
+ no shutdown
+interface Tunnel10
+ description Tunnel chiffre vers RTR-BOUT
+ ip address 172.16.10.1 255.255.255.252
+ ip mtu 1476
+ tunnel source GigabitEthernet0/0
+ tunnel destination 198.51.100.2
+ tunnel protection ipsec profile TUNNEL
+ip route 198.51.100.2 255.255.255.255 203.0.113.1
+ip route 10.20.10.0 255.255.255.0 172.16.10.2
+ip route 10.10.40.0 255.255.255.0 10.10.90.2
+line con 0
+ logging synchronous
+end

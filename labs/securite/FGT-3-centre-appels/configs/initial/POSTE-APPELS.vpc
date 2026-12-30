@@ -1,0 +1,2 @@
+set pcname POSTE-APPELS
+ip 192.168.70.25/24 192.168.70.1

@@ -1,0 +1,21 @@
+hostname FW-PARFUM
+no ip domain lookup
+interface GigabitEthernet0/0
+ description Vers RTR-SIEGE
+ ip address 10.10.90.2 255.255.255.248
+ ip access-group DEPUIS-LE-TUNNEL in
+ no shutdown
+interface GigabitEthernet0/1
+ description Vers SRV-PHOTOS
+ ip address 10.10.40.1 255.255.255.0
+ no shutdown
+ip access-list extended DEPUIS-LE-TUNNEL
+ permit tcp any any
+ permit udp any any
+ permit icmp any any echo
+ permit icmp any any echo-reply
+ deny icmp any any
+ip route 0.0.0.0 0.0.0.0 10.10.90.1
+line con 0
+ logging synchronous
+end

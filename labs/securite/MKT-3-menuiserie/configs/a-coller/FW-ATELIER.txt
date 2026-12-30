@@ -1,0 +1,5 @@
+/system/identity/set name=FW-ATELIER
+/ip/dhcp-client/set [find] add-default-route=no
+/ip/address/add address=192.168.20.1/24 interface=ether2
+/ip/address/add address=198.51.100.2/30 interface=ether3
+/ip/route/add dst-address=0.0.0.0/0 gateway=198.51.100.1

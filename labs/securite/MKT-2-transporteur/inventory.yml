@@ -1,0 +1,32 @@
+# MKT-2 · entrée de scripts/make_unl.py
+lab:
+  id: MKT-2
+  title: "Six portes ouvertes sur Internet"
+  author: "Hilaire TCHOUATEU"
+
+eve:
+  habillage: mtc
+  name: MKT-2-Transporteur
+  nodes:
+    INTERNET: {template: vios-l3, icon: Router-2D-Gen-Dark-S.svg, position: [980, 180]}
+    FW-TRANSPORT: {template: mikrotik, icon: Router-2D-MikroTik-S.svg, position: [600, 300]}
+    SW1: {template: vios-l2, icon: Switch-2D-L2-Generic-S.svg, position: [600, 560]}
+    BUREAU: {template: vpcs, icon: PC-2D-Desktop-Generic-S.svg, position: [280, 740]}
+    ATELIER: {template: vpcs, icon: PC-2D-Laptop-Generic-S.svg, position: [920, 740]}
+  links:
+    - [FW-TRANSPORT, ether3, INTERNET, Gi0/0]
+    - [FW-TRANSPORT, ether2, SW1, Gi0/0]
+    - [SW1, Gi0/1, BUREAU, eth0]
+    - [SW1, Gi0/2, ATELIER, eth0]
+  clouds:
+    - {name: Gestion, type: pnet0, node: FW-TRANSPORT, iface: ether1, position: [220, 300]}
+  zones:
+    - {label: "LE BUREAU", x: 130, y: 610, w: 330, h: 280, color: "#3E9A2B", title_color: "#3E9A2B"}
+    - {label: "L'ATELIER", x: 760, y: 610, w: 330, h: 280, color: "#D97706", title_color: "#D97706"}
+  texts:
+    - {x: 760, y: 380, text: "FW-TRANSPORT · pare-feu MikroTik\nether2 192.168.10.1/24\nether3 203.0.113.2/30"}
+
+nodes:
+  - {name: BUREAU, ip: "192.168.10.20/24"}
+  - {name: ATELIER, ip: "192.168.10.30/24"}
+  - {name: INTERNET, ip: "203.0.113.1/30"}

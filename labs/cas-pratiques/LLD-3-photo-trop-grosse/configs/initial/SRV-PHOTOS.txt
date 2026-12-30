@@ -1,0 +1,17 @@
+hostname SRV-PHOTOS
+no ip domain lookup
+no ip routing
+ip default-gateway 10.10.40.1
+username photo privilege 15 secret Photo123
+ip tcp path-mtu-discovery
+ip tcp mss 1460
+ip http server
+ip http authentication local
+ip http path flash0:
+interface GigabitEthernet0/0
+ description Vers FW-PARFUM
+ ip address 10.10.40.20 255.255.255.0
+ no shutdown
+line con 0
+ logging synchronous
+end
