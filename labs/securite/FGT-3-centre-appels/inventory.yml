@@ -1,0 +1,29 @@
+# FGT-3 · entrée de scripts/make_unl.py
+lab:
+  id: FGT-3
+  title: "Internet marche, mais les appels hachent"
+  author: "Hilaire TCHOUATEU"
+
+eve:
+  habillage: mtc
+  name: FGT-3-Centre-Appels
+  nodes:
+    FW: {template: fortigate-72, icon: Firewall-2D-FGT-S.svg, position: [600, 300]}
+    POSTE-APPELS: {template: vpcs, icon: PC-2D-Desktop-Generic-S.svg, position: [250, 620]}
+    OPERATEURS: {template: vios-l3-k9, icon: Router-2D-Gen-Dark-S.svg, position: [950, 620]}
+  links:
+    - [FW, port4, POSTE-APPELS, eth0]
+    - [FW, port2, OPERATEURS, Gi0/0]
+    - [FW, port3, OPERATEURS, Gi0/1]
+  clouds:
+    - {name: Gestion, type: pnet0, node: FW, iface: port1, position: [250, 300]}
+  zones:
+    - {label: "POSTES · 192.168.70.0/24", x: 110, y: 430, w: 380, h: 340, color: "#0B37D4", title_color: "#0B37D4"}
+    - {label: "OPÉRATEURS · deux lignes Internet", x: 800, y: 430, w: 380, h: 340, color: "#D97706", title_color: "#D97706"}
+  texts:
+    - {x: 880, y: 230, text: "FW · pare-feu FortiGate 7.2\nport2 ligne 1 · 203.0.113.1/24\nport3 ligne 2 · 192.0.2.1/24\nport4 postes · 192.168.70.1/24"}
+    - {x: 820, y: 710, text: "Service d'appels : 198.51.100.10"}
+
+nodes:
+  - {name: POSTE-APPELS, ip: "192.168.70.25/24"}
+  - {name: OPERATEURS, ip: "203.0.113.2 · 192.0.2.2 · 198.51.100.10"}

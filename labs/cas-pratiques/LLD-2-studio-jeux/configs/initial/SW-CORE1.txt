@@ -1,0 +1,28 @@
+hostname SW-CORE1
+no ip domain lookup
+vtp mode transparent
+spanning-tree mode rapid-pvst
+vlan 10
+ name STUDIO
+interface GigabitEthernet0/0
+ description Vers SW-CORE2
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ switchport trunk allowed vlan 10
+ no shutdown
+interface GigabitEthernet0/1
+ description Vers SW-ACCUEIL, 100 Mbit/s
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ switchport trunk allowed vlan 10
+ spanning-tree vlan 10 cost 19
+ no shutdown
+interface GigabitEthernet0/2
+ description Vers SRV-FICHIERS
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast edge
+ no shutdown
+line con 0
+ logging synchronous
+end

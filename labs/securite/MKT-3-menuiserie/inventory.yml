@@ -1,0 +1,34 @@
+# MKT-3 · entrée de scripts/make_unl.py
+lab:
+  id: MKT-3
+  title: "400 km, un seul réseau"
+  author: "Hilaire TCHOUATEU"
+
+eve:
+  habillage: mtc
+  name: MKT-3-Menuiserie
+  nodes:
+    INTERNET: {template: vios-l3, icon: Router-2D-Gen-Dark-S.svg, position: [600, 180]}
+    FW-BUREAU: {template: mikrotik, icon: Router-2D-MikroTik-S.svg, position: [300, 360]}
+    FW-ATELIER: {template: mikrotik, icon: Router-2D-MikroTik-S.svg, position: [900, 360]}
+    PC-BUREAU: {template: vpcs, icon: PC-2D-Desktop-Generic-S.svg, position: [300, 680]}
+    PC-ATELIER: {template: vpcs, icon: PC-2D-Desktop-Generic-S.svg, position: [900, 680]}
+  links:
+    - [FW-BUREAU, ether3, INTERNET, Gi0/0]
+    - [FW-ATELIER, ether3, INTERNET, Gi0/1]
+    - [FW-BUREAU, ether2, PC-BUREAU, eth0]
+    - [FW-ATELIER, ether2, PC-ATELIER, eth0]
+  clouds:
+    - {name: Gestion-B, type: pnet0, node: FW-BUREAU, iface: ether1, position: [20, 200]}
+    - {name: Gestion-A, type: pnet0, node: FW-ATELIER, iface: ether1, position: [1180, 200]}
+  zones:
+    - {label: "LE BUREAU", x: 130, y: 560, w: 340, h: 280, color: "#3E9A2B", title_color: "#3E9A2B"}
+    - {label: "L'ATELIER", x: 730, y: 560, w: 340, h: 280, color: "#D97706", title_color: "#D97706"}
+  texts:
+    - {x: 500, y: 350, text: "FW-BUREAU\nether3 203.0.113.2\nether2 192.168.10.1"}
+    - {x: 500, y: 460, text: "FW-ATELIER\nether3 198.51.100.2\nether2 192.168.20.1"}
+
+nodes:
+  - {name: PC-BUREAU, ip: "192.168.10.20/24"}
+  - {name: PC-ATELIER, ip: "192.168.20.20/24"}
+  - {name: INTERNET, ip: "203.0.113.1/30"}

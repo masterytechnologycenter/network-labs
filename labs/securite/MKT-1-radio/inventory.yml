@@ -1,0 +1,32 @@
+# MKT-1 · entrée de scripts/make_unl.py
+lab:
+  id: MKT-1
+  title: "Un seul poste prend tout Internet"
+  author: "Hilaire TCHOUATEU"
+
+eve:
+  habillage: mtc
+  name: MKT-1-Radio
+  nodes:
+    INTERNET: {template: vios-l3, icon: Router-2D-Gen-Dark-S.svg, position: [980, 180]}
+    FW-RADIO: {template: mikrotik, icon: Router-2D-MikroTik-S.svg, position: [600, 300]}
+    SW1: {template: vios-l2, icon: Switch-2D-L2-Generic-S.svg, position: [600, 560]}
+    STUDIO: {template: vpcs, icon: PC-2D-Laptop-Generic-S.svg, position: [280, 740]}
+    MONTAGE: {template: vios-l3, icon: PC-2D-Desktop-Generic-S.svg, position: [920, 740]}
+  links:
+    - [FW-RADIO, ether3, INTERNET, Gi0/0]
+    - [FW-RADIO, ether2, SW1, Gi0/0]
+    - [SW1, Gi0/1, STUDIO, eth0]
+    - [SW1, Gi0/2, MONTAGE, Gi0/0]
+  clouds:
+    - {name: Gestion, type: pnet0, node: FW-RADIO, iface: ether1, position: [220, 300]}
+  zones:
+    - {label: "LE DIRECT", x: 130, y: 610, w: 330, h: 280, color: "#3E9A2B", title_color: "#3E9A2B"}
+    - {label: "LE MONTAGE", x: 760, y: 610, w: 330, h: 280, color: "#D97706", title_color: "#D97706"}
+  texts:
+    - {x: 760, y: 380, text: "FW-RADIO · pare-feu MikroTik\nether2 192.168.10.1/24\nether3 203.0.113.2/30"}
+
+nodes:
+  - {name: STUDIO, ip: "192.168.10.20/24"}
+  - {name: MONTAGE, ip: "192.168.10.50/24"}
+  - {name: INTERNET, ip: "192.0.2.10/32"}

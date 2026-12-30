@@ -1,0 +1,32 @@
+# LLD-2 · entrée de scripts/make_unl.py
+# SW-ACCUEIL reste le PREMIER nœud : son adresse MAC est la plus petite, c'est la panne du lab.
+lab:
+  id: LLD-2
+  title: "Ce vieux switch commande tout"
+  author: "Hilaire TCHOUATEU"
+
+eve:
+  habillage: mtc
+  name: LLD-2-Studio-Jeux
+  nodes:
+    SW-ACCUEIL: {template: vios-l2, icon: Switch-2D-L2-Generic-S.svg, position: [600, 520]}
+    SW-CORE1: {template: vios-l2, icon: Switch-2D-L3-Generic-S.svg, position: [300, 260]}
+    SW-CORE2: {template: vios-l2, icon: Switch-2D-L3-Generic-S.svg, position: [900, 260]}
+    SRV-FICHIERS: {template: vpcs, icon: Server-2D-Generic-S.svg, position: [220, 700]}
+    PC-ART1: {template: vpcs, icon: PC-2D-Desktop-Generic-S.svg, position: [980, 700]}
+  links:
+    - [SW-CORE1, Gi0/0, SW-CORE2, Gi0/0]
+    - [SW-CORE1, Gi0/1, SW-ACCUEIL, Gi0/1]
+    - [SW-CORE2, Gi0/1, SW-ACCUEIL, Gi0/2]
+    - [SW-CORE1, Gi0/2, SRV-FICHIERS, eth0]
+    - [SW-CORE2, Gi0/2, PC-ART1, eth0]
+  zones:
+    - {label: "SERVEURS · VLAN 10", x: 90, y: 600, w: 300, h: 230, color: "#7A5BE0", title_color: "#7A5BE0"}
+    - {label: "GRAPHISTES · VLAN 10", x: 840, y: 600, w: 300, h: 230, color: "#1F5CF0", title_color: "#1F5CF0"}
+  texts:
+    - {x: 500, y: 180, text: "Lien rapide entre les deux cœurs"}
+    - {x: 480, y: 640, text: "Accueil : vieux switch\nliens à 100 Mbit/s (coût 19)"}
+
+nodes:
+  - {name: SRV-FICHIERS, ip: "10.10.10.10/24"}
+  - {name: PC-ART1, ip: "10.10.10.50/24"}

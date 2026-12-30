@@ -1,0 +1,27 @@
+# FGT-2 · entrée de scripts/make_unl.py
+lab:
+  id: FGT-2
+  title: "Le site est en ligne, mais les clients ne le voient pas"
+  author: "Hilaire TCHOUATEU"
+
+eve:
+  habillage: mtc
+  name: FGT-2-Fleurs
+  nodes:
+    FW: {template: fortigate-72, icon: Firewall-2D-FGT-S.svg, position: [600, 300]}
+    CLIENT: {template: vpcs, icon: PC-2D-Desktop-Generic-S.svg, position: [250, 620]}
+    SERVEUR-WEB: {template: vpcs, icon: Server-2D-Generic-S.svg, position: [950, 620]}
+  links:
+    - [FW, port2, CLIENT, eth0]
+    - [FW, port3, SERVEUR-WEB, eth0]
+  clouds:
+    - {name: Gestion, type: pnet0, node: FW, iface: port1, position: [250, 300]}
+  zones:
+    - {label: "INTERNET SIMULÉ · 203.0.113.0/24", x: 110, y: 430, w: 380, h: 340, color: "#D97706", title_color: "#D97706"}
+    - {label: "SERVEURS · 192.168.50.0/24", x: 800, y: 430, w: 380, h: 340, color: "#0B37D4", title_color: "#0B37D4"}
+  texts:
+    - {x: 880, y: 250, text: "FW · pare-feu FortiGate 7.2\nport2 203.0.113.1/24\nport3 192.168.50.1/24\nAdresse du site : 203.0.113.10"}
+
+nodes:
+  - {name: CLIENT, ip: "203.0.113.77/24"}
+  - {name: SERVEUR-WEB, ip: "192.168.50.20/24"}

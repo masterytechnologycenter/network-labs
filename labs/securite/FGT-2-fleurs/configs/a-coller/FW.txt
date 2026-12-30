@@ -1,0 +1,24 @@
+config system global
+ set hostname FW-FLEURS
+end
+config system interface
+ edit port1
+  set alias GESTION
+  set mode dhcp
+  set allowaccess ping https http
+ next
+ edit port2
+  set alias INTERNET
+  set mode static
+  set ip 203.0.113.1 255.255.255.0
+  set allowaccess ping
+  set role wan
+ next
+ edit port3
+  set alias SERVEURS
+  set mode static
+  set ip 192.168.50.1 255.255.255.0
+  set allowaccess ping
+  set role dmz
+ next
+end

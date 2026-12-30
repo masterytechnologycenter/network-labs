@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<lab name="MKT-1-Radio" id="7d3d0044-3a07-559f-99db-aecd2beba9f6" version="1" scripttimeout="300" lock="0" author="Hilaire TCHOUATEU">
+  <description>MKT-1 · Un seul poste prend tout Internet</description>
+  <topology>
+    <nodes>
+      <node id="1" name="INTERNET" type="qemu" template="vios" image="vios-adventerprisek9-m.spa.159-3.m2" uuid="49639a2d-9f67-55e1-ae12-93c6e81844c9" cpu="1" ram="1024" ethernet="4" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -rtc base=utc" qemu_arch="x86_64" console="telnet" delay="0" icon="Router.png" config="1" left="980" top="194">
+        <interface id="0" name="Gi0/0" type="ethernet" network_id="1"/>
+      </node>
+      <node id="2" name="FW-RADIO" type="qemu" template="mikrotik" image="mikrotik-7.25.3" uuid="2c3a107d-a4e5-5052-87d2-84feae25f332" cpu="1" ram="256" ethernet="4" console="telnet" delay="0" icon="Router.png" config="0" left="600" top="314">
+        <interface id="0" name="ether1" type="ethernet" network_id="5"/>
+        <interface id="1" name="ether2" type="ethernet" network_id="2"/>
+        <interface id="2" name="ether3" type="ethernet" network_id="1"/>
+      </node>
+      <node id="3" name="SW1" type="qemu" template="viosl2" image="viosl2-adventerprisek9-m.ssa.high_iron_20200929" uuid="4c10b0cb-36b0-573e-8fcd-3e52084cf047" cpu="1" ram="1024" ethernet="8" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -rtc base=utc" qemu_arch="x86_64" console="telnet" delay="0" icon="Switch.png" config="0" left="600" top="574">
+        <interface id="0" name="Gi0/0" type="ethernet" network_id="2"/>
+        <interface id="1" name="Gi0/1" type="ethernet" network_id="3"/>
+        <interface id="2" name="Gi0/2" type="ethernet" network_id="4"/>
+      </node>
+      <node id="4" name="STUDIO" type="vpcs" template="vpcs" image="" ethernet="1" console="telnet" delay="0" icon="Laptop.png" config="1" left="280" top="754">
+        <interface id="0" name="eth0" type="ethernet" network_id="3"/>
+      </node>
+      <node id="5" name="MONTAGE" type="qemu" template="vios" image="vios-adventerprisek9-m.spa.159-3.m2" uuid="42de3769-8d05-52ce-8652-880193126553" cpu="1" ram="1024" ethernet="4" qemu_options="-machine type=pc,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -rtc base=utc" qemu_arch="x86_64" console="telnet" delay="0" icon="Desktop.png" config="1" left="920" top="754">
+        <interface id="0" name="Gi0/0" type="ethernet" network_id="4"/>
+      </node>
+    </nodes>
+    <networks>
+      <network id="1" type="bridge" name="Net-FW-RADIO-INTERNET" left="790" top="254" visibility="0"/>
+      <network id="2" type="bridge" name="Net-FW-RADIO-SW1" left="600" top="444" visibility="0"/>
+      <network id="3" type="bridge" name="Net-SW1-STUDIO" left="440" top="664" visibility="0"/>
+      <network id="4" type="bridge" name="Net-SW1-MONTAGE" left="760" top="664" visibility="0"/>
+      <network id="5" type="pnet0" name="Gestion" left="220" top="314" visibility="1"/>
+    </networks>
+  </topology>
+  <objects>
+    <textobjects>
+      <textobject id="1" name="LE DIRECT" type="square">
+        <data>PGRpdiBpZD0iY3VzdG9tU2hhcGUxIiBjbGFzcz0iY3VzdG9tU2hhcGUgY3VzdG9tU2hhcGUxIGNvbnRleHQtbWVudSIgZGF0YS1wYXRoPSIxIiBzdHlsZT0iZGlzcGxheTogaW5saW5lOyBwb3NpdGlvbjogYWJzb2x1dGU7IGxlZnQ6IDEzMHB4OyB0b3A6IDYyNHB4OyBjdXJzb3I6IG1vdmU7IHotaW5kZXg6IDE7Ij48c3ZnIHdpZHRoPSIzMzAiIGhlaWdodD0iMjgwIj48cmVjdCB4PSIxLjUiIHk9IjEuNSIgd2lkdGg9IjMyNyIgaGVpZ2h0PSIyNzciIHJ4PSIxNCIgZmlsbD0iIzNFOUEyQiIgZmlsbC1vcGFjaXR5PSIwLjEiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlPSIjM0U5QTJCIiBzdHJva2UtZGFzaGFycmF5PSIxMCw2Ij48L3JlY3Q+PC9zdmc+PC9kaXY+</data>
+      </textobject>
+      <textobject id="2" name="LE DIRECT (titre)" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDIiIGNsYXNzPSJjdXN0b21TaGFwZSBjdXN0b21UZXh0IGNvbnRleHQtbWVudSIgZGF0YS1wYXRoPSIyIiBzdHlsZT0icG9zaXRpb246IGFic29sdXRlOyBkaXNwbGF5OiBibG9jazsgdG9wOiA2MTJweDsgbGVmdDogMTQ0cHg7IGN1cnNvcjogbW92ZTsgei1pbmRleDogMTAwMTsiPjxwIHN0eWxlPSJwYWRkaW5nLXRvcDozcHg7cGFkZGluZy1yaWdodDoxMnB4O3BhZGRpbmctYm90dG9tOjNweDtwYWRkaW5nLWxlZnQ6MTJweDtiYWNrZ3JvdW5kLWNvbG9yOnJnYmEoNjIsIDE1NCwgNDMsIDEpO2JvcmRlci1yYWRpdXM6MTJweDsiIHBvc2l0aW9uYWJsZT0idHJ1ZSI+PHNwYW4gc3R5bGU9ImNvbG9yOnJnYmEoMjU1LCAyNTUsIDI1NSwgMSk7Ij48c3BhbiBzdHlsZT0iZm9udC1zaXplOjE0cHg7Ij5MRSBESVJFQ1Q8L3NwYW4+PC9zcGFuPjwvcD48L2Rpdj4=</data>
+      </textobject>
+      <textobject id="3" name="LE MONTAGE" type="square">
+        <data>PGRpdiBpZD0iY3VzdG9tU2hhcGUzIiBjbGFzcz0iY3VzdG9tU2hhcGUgY3VzdG9tU2hhcGUzIGNvbnRleHQtbWVudSIgZGF0YS1wYXRoPSIzIiBzdHlsZT0iZGlzcGxheTogaW5saW5lOyBwb3NpdGlvbjogYWJzb2x1dGU7IGxlZnQ6IDc2MHB4OyB0b3A6IDYyNHB4OyBjdXJzb3I6IG1vdmU7IHotaW5kZXg6IDE7Ij48c3ZnIHdpZHRoPSIzMzAiIGhlaWdodD0iMjgwIj48cmVjdCB4PSIxLjUiIHk9IjEuNSIgd2lkdGg9IjMyNyIgaGVpZ2h0PSIyNzciIHJ4PSIxNCIgZmlsbD0iI0Q5NzcwNiIgZmlsbC1vcGFjaXR5PSIwLjEiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlPSIjRDk3NzA2IiBzdHJva2UtZGFzaGFycmF5PSIxMCw2Ij48L3JlY3Q+PC9zdmc+PC9kaXY+</data>
+      </textobject>
+      <textobject id="4" name="LE MONTAGE (titre)" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDQiIGNsYXNzPSJjdXN0b21TaGFwZSBjdXN0b21UZXh0IGNvbnRleHQtbWVudSIgZGF0YS1wYXRoPSI0IiBzdHlsZT0icG9zaXRpb246IGFic29sdXRlOyBkaXNwbGF5OiBibG9jazsgdG9wOiA2MTJweDsgbGVmdDogNzc0cHg7IGN1cnNvcjogbW92ZTsgei1pbmRleDogMTAwMTsiPjxwIHN0eWxlPSJwYWRkaW5nLXRvcDozcHg7cGFkZGluZy1yaWdodDoxMnB4O3BhZGRpbmctYm90dG9tOjNweDtwYWRkaW5nLWxlZnQ6MTJweDtiYWNrZ3JvdW5kLWNvbG9yOnJnYmEoMjE3LCAxMTksIDYsIDEpO2JvcmRlci1yYWRpdXM6MTJweDsiIHBvc2l0aW9uYWJsZT0idHJ1ZSI+PHNwYW4gc3R5bGU9ImNvbG9yOnJnYmEoMjU1LCAyNTUsIDI1NSwgMSk7Ij48c3BhbiBzdHlsZT0iZm9udC1zaXplOjE0cHg7Ij5MRSBNT05UQUdFPC9zcGFuPjwvc3Bhbj48L3A+PC9kaXY+</data>
+      </textobject>
+      <textobject id="5" name="FW-RADIO · pare-feu MikroTik" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDUiIGNsYXNzPSJjdXN0b21TaGFwZSBjdXN0b21UZXh0IGNvbnRleHQtbWVudSIgZGF0YS1wYXRoPSI1IiBzdHlsZT0icG9zaXRpb246IGFic29sdXRlOyBkaXNwbGF5OiBibG9jazsgdG9wOiAzOTRweDsgbGVmdDogNzYwcHg7IGN1cnNvcjogbW92ZTsgei1pbmRleDogMTAwMjsiPjxwIHN0eWxlPSJwYWRkaW5nLXRvcDo2cHg7cGFkZGluZy1yaWdodDoxMHB4O3BhZGRpbmctYm90dG9tOjZweDtwYWRkaW5nLWxlZnQ6MTBweDtib3JkZXItbGVmdC1zdHlsZTpzb2xpZDtib3JkZXItY29sb3I6cmdiYSgxMSwgNTUsIDIxMiwgMSk7YmFja2dyb3VuZC1jb2xvcjpyZ2JhKDI1NSwgMjU1LCAyNTUsIDEpO2JvcmRlci1yYWRpdXM6OHB4OyIgcG9zaXRpb25hYmxlPSJ0cnVlIj48c3BhbiBzdHlsZT0iY29sb3I6cmdiYSgzMCwgMzcsIDUxLCAxKTsiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTonRGVqYVZ1IFNhbnMgTW9ubycsIENvbnNvbGFzLCBtb25vc3BhY2U7Ij48c3BhbiBzdHlsZT0iZm9udC1zaXplOjEycHg7Ij5GVy1SQURJTyAmIzE4MzsgcGFyZS1mZXUgTWlrcm9UaWs8L3NwYW4+PC9zcGFuPjwvc3Bhbj48YnI+PHNwYW4gc3R5bGU9ImNvbG9yOnJnYmEoMzAsIDM3LCA1MSwgMSk7Ij48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6J0RlamFWdSBTYW5zIE1vbm8nLCBDb25zb2xhcywgbW9ub3NwYWNlOyI+PHNwYW4gc3R5bGU9ImZvbnQtc2l6ZToxMnB4OyI+ZXRoZXIyIDE5Mi4xNjguMTAuMS8yNDwvc3Bhbj48L3NwYW4+PC9zcGFuPjxicj48c3BhbiBzdHlsZT0iY29sb3I6cmdiYSgzMCwgMzcsIDUxLCAxKTsiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTonRGVqYVZ1IFNhbnMgTW9ubycsIENvbnNvbGFzLCBtb25vc3BhY2U7Ij48c3BhbiBzdHlsZT0iZm9udC1zaXplOjEycHg7Ij5ldGhlcjMgMjAzLjAuMTEzLjIvMzA8L3NwYW4+PC9zcGFuPjwvc3Bhbj48L3A+PC9kaXY+</data>
+      </textobject>
+      <textobject id="6" name="Bandeau" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDYiIGNsYXNzPSJjdXN0b21TaGFwZSBjdXN0b21UZXh0IGNvbnRleHQtbWVudSIgZGF0YS1wYXRoPSI2IiBzdHlsZT0icG9zaXRpb246IGFic29sdXRlOyBkaXNwbGF5OiBibG9jazsgdG9wOiA0MHB4OyBsZWZ0OiA0MHB4OyB3aWR0aDogMTQzMHB4OyBoZWlnaHQ6IDEwNHB4OyBjdXJzb3I6IG1vdmU7IHotaW5kZXg6IDEwMDM7Ij48cCBzdHlsZT0icGFkZGluZy10b3A6MTRweDtwYWRkaW5nLXJpZ2h0OjI0cHg7cGFkZGluZy1ib3R0b206MTRweDtwYWRkaW5nLWxlZnQ6MjRweDtiYWNrZ3JvdW5kLWNvbG9yOnJnYmEoNiwgMjAsIDUxLCAxKTtib3JkZXItcmFkaXVzOjE0cHg7IiBwb3NpdGlvbmFibGU9InRydWUiPjxzcGFuIHN0eWxlPSJjb2xvcjpyZ2JhKDI1NSwgMjU1LCAyNTUsIDEpOyI+PHNwYW4gc3R5bGU9ImZvbnQtc2l6ZToxMnB4OyI+TUFTVEVSWTwvc3Bhbj48L3NwYW4+IDxzcGFuIHN0eWxlPSJjb2xvcjpyZ2JhKDc3LCAxMjMsIDI1NSwgMSk7Ij48c3BhbiBzdHlsZT0iZm9udC1zaXplOjEycHg7Ij5URUNIPC9zcGFuPjwvc3Bhbj4gPHNwYW4gc3R5bGU9ImNvbG9yOnJnYmEoMTA4LCAyMDEsIDQ3LCAxKTsiPjxzcGFuIHN0eWxlPSJmb250LXNpemU6MTJweDsiPkNFTlRFUjwvc3Bhbj48L3NwYW4+PHNwYW4gc3R5bGU9ImNvbG9yOnJnYmEoMTc0LCAxODQsIDE5OCwgMSk7Ij48c3BhbiBzdHlsZT0iZm9udC1zaXplOjEycHg7Ij4gJiMxODM7IExBQjwvc3Bhbj48L3NwYW4+PGJyPjxzcGFuIHN0eWxlPSJjb2xvcjpyZ2JhKDI1NSwgMjU1LCAyNTUsIDEpOyI+PHNwYW4gc3R5bGU9ImZvbnQtc2l6ZToyNHB4OyI+TUtULTEgJiMxODM7IFVuIHNldWwgcG9zdGUgcHJlbmQgdG91dCBJbnRlcm5ldDwvc3Bhbj48L3NwYW4+PGJyPjxzcGFuIHN0eWxlPSJiYWNrZ3JvdW5kLWNvbG9yOnJnYmEoODMsIDE3MiwgMzMsIDEpOyI+PHNwYW4gc3R5bGU9ImNvbG9yOnJnYmEoMjU1LCAyNTUsIDI1NSwgMSk7Ij48c3BhbiBzdHlsZT0iZm9udC1zaXplOjEycHg7Ij4mbmJzcDtWYWxpZGF0aW9uIGVuIGxhYiZuYnNwOzwvc3Bhbj48L3NwYW4+PC9zcGFuPjwvcD48L2Rpdj4=</data>
+      </textobject>
+    </textobjects>
+    <configs>
+      <config id="1">aG9zdG5hbWUgSU5URVJORVQKbm8gaXAgZG9tYWluIGxvb2t1cApubyBsb2dnaW5nIGNvbnNvbGUKaW50ZXJmYWNlIExvb3BiYWNrMAogaXAgYWRkcmVzcyAxOTIuMC4yLjEwIDI1NS4yNTUuMjU1LjI1NQppbnRlcmZhY2UgR2lnYWJpdEV0aGVybmV0MC8wCiBpcCBhZGRyZXNzIDIwMy4wLjExMy4xIDI1NS4yNTUuMjU1LjI1Mgogbm8gc2h1dGRvd24KZW5kCg==</config>
+      <config id="4">c2V0IHBjbmFtZSBTVFVESU8KaXAgMTkyLjE2OC4xMC4yMC8yNCAxOTIuMTY4LjEwLjEK</config>
+      <config id="5">aG9zdG5hbWUgTU9OVEFHRQpubyBpcCBkb21haW4gbG9va3VwCm5vIGxvZ2dpbmcgY29uc29sZQpubyBpcCByb3V0aW5nCmludGVyZmFjZSBHaWdhYml0RXRoZXJuZXQwLzAKIGlwIGFkZHJlc3MgMTkyLjE2OC4xMC41MCAyNTUuMjU1LjI1NS4wCiBubyBzaHV0ZG93bgppcCBkZWZhdWx0LWdhdGV3YXkgMTkyLjE2OC4xMC4xCmVuZAo=</config>
+    </configs>
+  </objects>
+</lab>

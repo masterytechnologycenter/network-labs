@@ -1,0 +1,28 @@
+hostname OPERATEURS
+no ip domain lookup
+policy-map OPERATEUR-1
+ class class-default
+  shape average 64000
+  queue-limit 20 packets
+  random-detect
+  random-detect precedence 0 4 9 5
+  random-detect exponential-weighting-constant 3
+interface Loopback0
+ ip address 198.51.100.10 255.255.255.255
+interface GigabitEthernet0/0
+ description Ligne 1
+ ip address 203.0.113.2 255.255.255.0
+ service-policy output OPERATEUR-1
+ no shutdown
+interface GigabitEthernet0/1
+ description Ligne 2
+ ip address 192.0.2.2 255.255.255.0
+ no shutdown
+ip sla 1
+ udp-jitter 203.0.113.1 16000 source-ip 203.0.113.2 num-packets 820 interval 70 control disable
+  request-data-size 500
+  threshold 900
+  timeout 900
+  frequency 60
+ip sla schedule 1 life forever start-time now
+end

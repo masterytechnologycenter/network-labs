@@ -1,0 +1,18 @@
+hostname COEUR
+no ip domain lookup
+interface GigabitEthernet0/0
+ description Vers RTR-SIEGE
+ ip address 10.70.90.2 255.255.255.248
+ no shutdown
+interface GigabitEthernet0/1
+ description VLAN 20 applications
+ ip address 10.70.20.1 255.255.255.0
+ no shutdown
+interface GigabitEthernet0/2
+ description VLAN 30 donnees
+ ip address 10.70.30.1 255.255.255.0
+ no shutdown
+ip route 0.0.0.0 0.0.0.0 10.70.90.1
+line con 0
+ logging synchronous
+end

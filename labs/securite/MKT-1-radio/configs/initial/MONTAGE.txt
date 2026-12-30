@@ -1,0 +1,9 @@
+hostname MONTAGE
+no ip domain lookup
+no logging console
+no ip routing
+interface GigabitEthernet0/0
+ ip address 192.168.10.50 255.255.255.0
+ no shutdown
+ip default-gateway 192.168.10.1
+end

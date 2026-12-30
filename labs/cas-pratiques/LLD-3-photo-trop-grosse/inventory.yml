@@ -1,0 +1,32 @@
+# LLD-3 · entrée de scripts/make_unl.py
+lab:
+  id: LLD-3
+  title: "Trop gros : les mails passent, pas la photo"
+  author: "Hilaire TCHOUATEU"
+
+eve:
+  habillage: mtc
+  name: LLD-3-Photo-Trop-Grosse
+  nodes:
+    SRV-PHOTOS: {template: vios-l3, icon: Server-2D-Generic-S.svg, position: [200, 760]}
+    FW-PARFUM: {template: vios-l3, icon: Firewall-2D-Generic-S.svg, position: [200, 490]}
+    RTR-SIEGE: {template: vios-l3-k9, icon: Router-2D-Gen-Dark-S.svg, position: [200, 220]}
+    INTERNET: {template: vios-l3, icon: Cloud.png, position: [600, 220]}
+    RTR-BOUT: {template: vios-l3-k9, icon: Router-2D-Gen-Dark-S.svg, position: [1000, 220]}
+    PC-BOUT: {template: vios-l3, icon: PC-2D-Desktop-Generic-S.svg, position: [1000, 540]}
+  links:
+    - [SRV-PHOTOS, Gi0/0, FW-PARFUM, Gi0/1]
+    - [FW-PARFUM, Gi0/0, RTR-SIEGE, Gi0/1]
+    - [RTR-SIEGE, Gi0/0, INTERNET, Gi0/0]
+    - [INTERNET, Gi0/1, RTR-BOUT, Gi0/0]
+    - [RTR-BOUT, Gi0/1, PC-BOUT, Gi0/0]
+  zones:
+    - {label: "LE SIÈGE", x: 60, y: 370, w: 520, h: 530, color: "#7A5BE0", title_color: "#7A5BE0"}
+    - {label: "LA BOUTIQUE", x: 780, y: 410, w: 560, h: 260, color: "#D9731A", title_color: "#D9731A"}
+  texts:
+    - {x: 330, y: 760, text: "SRV-PHOTOS\nGi0/0 10.10.40.20/24"}
+    - {x: 330, y: 490, text: "Le pare-feu filtre\nles messages ICMP"}
+    - {x: 420, y: 120, text: "Tunnel10 · GRE + IPsec\n172.16.10.1 vers 172.16.10.2"}
+    - {x: 1110, y: 540, text: "PC-BOUT\nGi0/0 10.20.10.11/24"}
+
+nodes: []

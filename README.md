@@ -16,6 +16,11 @@ Les images d'équipements ne sont pas fournies.
 | ID | Lab | Niveau | Vidéo | Zip |
 |----|-----|--------|-------|-----|
 | FGT-1 | [FortiGate : la règle existe, mais elle bloque quand même](labs/securite/FGT-1-laiterie/README.md) | Débutant à intermédiaire | à venir | [Page du lab](https://labs.masterytechcenter.com/securite/FGT-1-laiterie/) |
+| FGT-2 | [FortiGate : le site est en ligne, mais les clients ne le voient pas](labs/securite/FGT-2-fleurs/README.md) | Débutant à intermédiaire | à venir | [Page du lab](https://labs.masterytechcenter.com/securite/FGT-2-fleurs/) |
+| FGT-3 | [FortiGate : Internet marche, mais les appels hachent](labs/securite/FGT-3-centre-appels/README.md) | Débutant à intermédiaire | à venir | [Page du lab](https://labs.masterytechcenter.com/securite/FGT-3-centre-appels/) |
+| MKT-1 | [MikroTik : un seul poste prend tout Internet](labs/securite/MKT-1-radio/README.md) | Débutant à intermédiaire | à venir | [Page du lab](https://labs.masterytechcenter.com/securite/MKT-1-radio/) |
+| MKT-2 | [MikroTik : six portes ouvertes sur Internet](labs/securite/MKT-2-transporteur/README.md) | Débutant à intermédiaire | à venir | [Page du lab](https://labs.masterytechcenter.com/securite/MKT-2-transporteur/) |
+| MKT-3 | [MikroTik : 400 km, un seul réseau (VPN WireGuard)](labs/securite/MKT-3-menuiserie/README.md) | Débutant à intermédiaire | à venir | [Page du lab](https://labs.masterytechcenter.com/securite/MKT-3-menuiserie/) |
 | SEC-01 | [Palo Alto : la DMZ injoignable après un NAT](labs/securite/SEC-01-paloalto-nat-dmz/README.md) | Intermédiaire | à venir | à venir |
 | SEC-01 | [DMZ : le site web coupé par une carte de sauvegarde](labs/securite/SEC-01-retour-asymetrique-dmz/README.md) | Intermédiaire | à venir | à venir |
 
@@ -41,6 +46,9 @@ Les images d'équipements ne sont pas fournies.
 | CAS-01 | [Segmentation sécurisée avec OSPF multi-area et Palo Alto](labs/cas-pratiques/CAS-01-ospf-segmentation-paloalto/README.md) | Avancé | à venir | [PDF](labs/cas-pratiques/CAS-01-ospf-segmentation-paloalto/docs/CAS-01_Lab-complet.pdf) |
 | CAS-02 | [BGP multi-homé sécurisé et VRF-lite avec Palo Alto](labs/cas-pratiques/CAS-02-bgp-edge-security/README.md) | Avancé | à venir | [PDF](labs/cas-pratiques/CAS-02-bgp-edge-security/docs/CAS-02_Lab-complet.pdf) |
 | LLD-1 | [Deux routeurs, et tout s'arrête quand même](labs/cas-pratiques/LLD-1-cinema/README.md) | Débutant à CCNA | à venir | [Page du lab](https://labs.masterytechcenter.com/cas-pratiques/LLD-1-cinema/) |
+| LLD-2 | [Ce vieux switch commande tout](labs/cas-pratiques/LLD-2-studio-jeux/README.md) | Débutant à CCNA | à venir | [Page du lab](https://labs.masterytechcenter.com/cas-pratiques/LLD-2-studio-jeux/) |
+| LLD-3 | [Trop gros ! Les mails passent, pas la photo](labs/cas-pratiques/LLD-3-photo-trop-grosse/README.md) | CCNA et plus | à venir | [Page du lab](https://labs.masterytechcenter.com/cas-pratiques/LLD-3-photo-trop-grosse/) |
+| OUT-1 | [Le réseau est lent ? Qui ment ?](labs/cas-pratiques/OUT-1-qui-ment/README.md) | Débutant à CCNA | à venir | [Page du lab](https://labs.masterytechcenter.com/cas-pratiques/OUT-1-qui-ment/) |
 
 ## Débutants
 | ID | Lab | Niveau | Vidéo | Zip |

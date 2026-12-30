@@ -1,0 +1,13 @@
+hostname INTERNET
+no ip domain lookup
+interface GigabitEthernet0/0
+ description Vers RTR-SIEGE
+ ip address 203.0.113.1 255.255.255.252
+ no shutdown
+interface GigabitEthernet0/1
+ description Vers RTR-AGENCE
+ ip address 198.51.100.1 255.255.255.252
+ no shutdown
+line con 0
+ logging synchronous
+end
