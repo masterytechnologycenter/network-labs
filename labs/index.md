@@ -19,7 +19,7 @@ Labs réseau et sécurité **gratuits**, construits à partir de vraies pannes d
   <li>✓ EVE-NG Community 5.0.1</li>
   <li>✓ PNETLab</li>
   <li>✓ Packet Tracer</li>
-  <li>44 labs en ligne</li>
+  <li>45 labs en ligne</li>
 </ul>
 
 </div>
@@ -28,7 +28,7 @@ Labs réseau et sécurité **gratuits**, construits à partir de vraies pannes d
 
 <div class="grid cards mtc-parcours" markdown>
 
--   :lucide-graduation-cap:{ .lg } **Débutants** <span class="mtc-count">3 labs</span>
+-   :lucide-graduation-cap:{ .lg } **Débutants** <span class="mtc-count">4 labs</span>
 
     ---
 

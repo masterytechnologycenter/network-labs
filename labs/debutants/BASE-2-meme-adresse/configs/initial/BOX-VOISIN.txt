@@ -1,0 +1,16 @@
+hostname BOX-VOISIN
+no ip domain lookup
+interface GigabitEthernet0/0
+ description Dans la maison (adresse privee)
+ ip address 192.168.1.1 255.255.255.0
+ ip nat inside
+ no shutdown
+interface GigabitEthernet0/1
+ description Vers l operateur (adresse publique)
+ ip address 203.0.113.58 255.255.255.0
+ ip nat outside
+ no shutdown
+access-list 1 permit 192.168.1.0 0.0.0.255
+line con 0
+ logging synchronous
+end
