@@ -1,0 +1,13 @@
+hostname ROUTEUR
+no ip domain lookup
+interface GigabitEthernet0/0
+ description Passerelle du quartier 192.168.1
+ ip address 192.168.1.1 255.255.255.0
+ no shutdown
+interface GigabitEthernet0/1
+ description Passerelle du quartier 192.168.2
+ ip address 192.168.2.1 255.255.255.0
+ no shutdown
+line con 0
+ logging synchronous
+end

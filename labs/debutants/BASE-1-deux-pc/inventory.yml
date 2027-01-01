@@ -1,0 +1,30 @@
+# BASE-1 · entrée de scripts/make_unl.py (vidéo A60-35 « Deux PC, un seul switch »)
+# Le switch et le routeur sont déjà réglés.
+lab:
+  id: BASE-1
+  title: "Deux PC, un seul switch"
+  author: "Hilaire TCHOUATEU"
+
+eve:
+  habillage: mtc
+  name: BASE-1-Deux-PC
+  nodes:
+    PC-INES: {template: vpcs, icon: PC-2D-Desktop-Generic-S.svg, position: [260, 640]}
+    PC-HUGO: {template: vpcs, icon: PC-2D-Desktop-Generic-S.svg, position: [940, 640]}
+    SWITCH: {template: vios-l2, icon: Switch-2D-L2-Generic-S.svg, position: [600, 440]}
+    ROUTEUR: {template: vios-l3, icon: Router-2D-Gen-Dark-S.svg, position: [600, 180]}
+  links:
+    - [PC-INES, eth0, SWITCH, Gi0/1]
+    - [PC-HUGO, eth0, SWITCH, Gi0/2]
+    - [ROUTEUR, Gi0/0, SWITCH, Gi1/1]
+    - [ROUTEUR, Gi0/1, SWITCH, Gi1/2]
+  zones:
+    - {label: "QUARTIER 192.168.1", x: 110, y: 540, w: 320, h: 240, color: "#1F5CF0", title_color: "#1F5CF0"}
+    - {label: "QUARTIER 192.168.2", x: 780, y: 540, w: 320, h: 240, color: "#D9731A", title_color: "#D9731A"}
+  texts:
+    - {x: 720, y: 170, text: "Gi0/0 : 192.168.1.1/24\nGi0/1 : 192.168.2.1/24"}
+
+nodes:
+  - {name: PC-INES, ip: "192.168.1.10/24"}
+  - {name: PC-HUGO, ip: "192.168.2.20/24"}
+  - {name: ROUTEUR, ip: "192.168.1.1/24 et 192.168.2.1/24"}

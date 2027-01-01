@@ -53,6 +53,7 @@ Les images d'équipements ne sont pas fournies.
 ## Débutants
 | ID | Lab | Niveau | Vidéo | Zip |
 |----|-----|--------|-------|-----|
+| BASE-1 | [Deux PC, un seul switch : ils se parlent ?](labs/debutants/BASE-1-deux-pc/README.md) | Débutant | à venir | [.zip](labs/debutants/BASE-1-deux-pc/topology/BASE-1-Deux-PC.zip) |
 | DEB-01 | [Switch ou routeur : qui fait quoi ?](labs/debutants/DEB-01-switch-vs-routeur/README.md) | Débutant | publiée | à venir |
 | DEB-07 | [Trunk 802.1Q : plusieurs VLAN, un seul câble](labs/debutants/DEB-07-trunk-8021q/README.md) | Débutant | à venir | à venir |
 
