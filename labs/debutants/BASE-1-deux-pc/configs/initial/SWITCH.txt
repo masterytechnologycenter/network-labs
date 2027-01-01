@@ -1,0 +1,16 @@
+hostname SWITCH
+no ip domain lookup
+vtp mode transparent
+interface range GigabitEthernet0/1 - 2
+ description Vers les PC
+ switchport mode access
+ spanning-tree portfast edge
+ no shutdown
+interface range GigabitEthernet1/1 - 2
+ description Vers ROUTEUR
+ switchport mode access
+ spanning-tree portfast edge
+ no shutdown
+line con 0
+ logging synchronous
+end
