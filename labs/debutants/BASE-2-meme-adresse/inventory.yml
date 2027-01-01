@@ -1,0 +1,35 @@
+# BASE-2 · entrée de scripts/make_unl.py (vidéo A60-37 « Des millions de box ont la même adresse »)
+# Panne voulue : BOX-VOISIN n'a pas la règle NAT. BOX-TOI est le modèle qui marche.
+lab:
+  id: BASE-2
+  title: "Deux box, la même adresse"
+  author: "Hilaire TCHOUATEU"
+
+eve:
+  habillage: mtc
+  name: BASE-2-Meme-Adresse
+  nodes:
+    SITE: {template: vpcs, icon: Server-2D-Generic-S.svg, position: [600, 90]}
+    OPERATEUR: {template: vios-l2, icon: Switch-2D-L2-Generic-S.svg, position: [600, 270]}
+    BOX-TOI: {template: vios-l3, icon: Router-2D-Gen-Dark-S.svg, position: [260, 540]}
+    BOX-VOISIN: {template: vios-l3, icon: Router-2D-Gen-Dark-S.svg, position: [940, 540]}
+    PC-TOI: {template: vpcs, icon: PC-2D-Desktop-Generic-S.svg, position: [260, 750]}
+    PC-VOISIN: {template: vpcs, icon: PC-2D-Desktop-Generic-S.svg, position: [940, 750]}
+  links:
+    - [SITE, eth0, OPERATEUR, Gi0/1]
+    - [BOX-TOI, Gi0/1, OPERATEUR, Gi1/1]
+    - [BOX-VOISIN, Gi0/1, OPERATEUR, Gi1/2]
+    - [PC-TOI, eth0, BOX-TOI, Gi0/0]
+    - [PC-VOISIN, eth0, BOX-VOISIN, Gi0/0]
+  zones:
+    - {label: "CHEZ TOI", x: 90, y: 410, w: 330, h: 470, color: "#1F5CF0", title_color: "#1F5CF0"}
+    - {label: "CHEZ TON VOISIN", x: 790, y: 410, w: 330, h: 470, color: "#D9731A", title_color: "#D9731A"}
+  texts:
+    - {x: 720, y: 70, text: "SITE : 203.0.113.100/24\nLes deux box, dedans : 192.168.1.1/24\nBOX-TOI, dehors : 203.0.113.7/24\nBOX-VOISIN, dehors : 203.0.113.58/24"}
+
+nodes:
+  - {name: PC-TOI, ip: "192.168.1.10/24"}
+  - {name: PC-VOISIN, ip: "192.168.1.10/24"}
+  - {name: BOX-TOI, ip: "192.168.1.1/24 et 203.0.113.7/24"}
+  - {name: BOX-VOISIN, ip: "192.168.1.1/24 et 203.0.113.58/24"}
+  - {name: SITE, ip: "203.0.113.100/24"}

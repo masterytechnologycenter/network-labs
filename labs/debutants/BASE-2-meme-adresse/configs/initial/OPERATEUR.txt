@@ -1,0 +1,10 @@
+hostname OPERATEUR
+no ip domain lookup
+vtp mode transparent
+interface range GigabitEthernet0/1 , GigabitEthernet1/1 - 2
+ switchport mode access
+ spanning-tree portfast edge
+ no shutdown
+line con 0
+ logging synchronous
+end

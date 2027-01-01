@@ -2,5 +2,6 @@
 nav:
   - index.md
   - "BASE-1 · Deux PC, un seul switch": BASE-1-deux-pc
+  - "BASE-2 · Deux box, la même adresse": BASE-2-meme-adresse
   - "DEB-01 · Switch ou routeur : qui fait quoi ?": DEB-01-switch-vs-routeur
   - "DEB-07 · Trunk 802.1Q : plusieurs VLAN, un seul câble": DEB-07-trunk-8021q
