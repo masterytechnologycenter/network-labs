@@ -12,6 +12,8 @@ nav:
   - "LAB 2.2 · Le téléphone s’allume mais reste sans tonalité": LAB-2.2-voix
   - "LAB 2.3 · Le schéma réseau est faux": LAB-2.3-cdp-lldp
   - "LAB 2.4 · Le site B ne joint plus le serveur du site A": LAB-2.4-multi-pannes
+  - "LAB 2.5 · Le switch du labo est devenu racine": LAB-2.5-root-guard
+  - "LAB 2.5 B · Depuis le remplacement de DIST1": LAB-2.5B-racine-rpvst
   - "LAB B1 · L'agence n'ouvre plus le site du fournisseur": LAB-B1-reseau
   - "LAB B2 · Le serveur répond au ping": LAB-B2-couches
   - "LAB B3 · Une adresse MAC inconnue sur le réseau de l'agence": LAB-B3-switch

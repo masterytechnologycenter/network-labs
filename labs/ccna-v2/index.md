@@ -21,3 +21,5 @@ Les labs de la **formation CCNA v2.0** de Mastery Tech Center, dans l'ordre des 
 | [LAB 2.2](LAB-2.2-voix/README.md) | Le téléphone s’allume mais reste sans tonalité | 2.2 · Les ports d’accès | Débutant |
 | [LAB 2.3](LAB-2.3-cdp-lldp/README.md) | Le schéma réseau est faux | 2.3 · CDP et LLDP | Débutant |
 | [LAB 2.4](LAB-2.4-multi-pannes/README.md) | Le site B ne joint plus le serveur du site A | 2.4 · Dépanner les niveaux 2 et 3 | Débutant |
+| [LAB 2.5](LAB-2.5-root-guard/README.md) | Le switch du labo est devenu racine | 2.5 · Rapid PVST+ | Débutant |
+| [LAB 2.5 B](LAB-2.5B-racine-rpvst/README.md) | Depuis le remplacement de DIST1, le VLAN 20 fait un détour | 2.5 · Rapid PVST+ : la racine et les rôles des ports | Débutant |
